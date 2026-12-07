@@ -80,7 +80,7 @@ struct ContentView: View {
                 KeychainHelper.shouldShowOnboarding = false
             }
         } else if store.accounts.isEmpty {
-            ServerAddressView(backgroundColor: .constant(Color.accent), brandImage: Image("BrandLogo"), sharedAccounts: sharedAccounts, userAgent: userAgent) { host, name, password in
+            HLVLoginView(userAgent: userAgent) { host, name, password in
                 store.addAccount(host: host, name: name, password: password)
             }
             .onAppear {

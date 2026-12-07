@@ -52,7 +52,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
             )
         }
 
-        _ = BGTaskScheduler.shared.register(forTaskWithIdentifier: "com.peterandlinda.iOCNotes.Sync", using: nil) { task in
+        _ = BGTaskScheduler.shared.register(forTaskWithIdentifier: "vip.hailua.notes.Sync", using: nil) { task in
             if let task = task as? BGAppRefreshTask {
                 print(task.description)
                 self.handleAppSync(task: task)
@@ -109,7 +109,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         if !KeychainHelper.server.isEmpty,
             let server = URL(string: KeychainHelper.server),
             let scheme = server.scheme, let host = server.host,
-            let dirGroupApps = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: "group.com.nextcloud.apps") {
+            let dirGroupApps = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: "group.vip.hailua.notes") {
             let account = NKShareAccounts.DataAccounts(withUrl: scheme + "://" + host, user: KeychainHelper.username)
             _ = NKShareAccounts().putShareAccounts(at: dirGroupApps, app: "nextcloudnotes", dataAccounts: [account])
         }
@@ -124,7 +124,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func scheduleAppSync() {
         BGTaskScheduler.shared.cancelAllTaskRequests()
-        let request = BGAppRefreshTaskRequest(identifier: "com.peterandlinda.iOCNotes.Sync")
+        let request = BGAppRefreshTaskRequest(identifier: "vip.hailua.notes.Sync")
        request.earliestBeginDate = Date(timeIntervalSinceNow: 600)
        do {
           try BGTaskScheduler.shared.submit(request)

@@ -19,19 +19,19 @@ class NCBrandOptions: NSObject {
 
     private override init() {}
 
-    var brandName: String = "Nextcloud"
+    var brandName: String = "HaiLua Notes"
     var textCopyrightNextcloudiOS: String = "Nextcloud Hydrogen for iOS %@ © 2024"
     var textCopyrightNextcloudServer: String = "Nextcloud Server %@"
-    var loginBaseUrl: String = "https://cloud.nextcloud.com"
+    var loginBaseUrl: String = "https://nex.xemthem.link"
 
-    var privacyUrl: String = "https://nextcloud.com/privacy"
-    var sourceCodeUrl: String = "https://github.com/nextcloud/notes-ios"
+    var privacyUrl: String = "https://nex.xemthem.link/hlvnotes/privacy"
+    var sourceCodeUrl: String = "https://github.com/vietcanhvn/hlvnotes-ios"
 
-    var capabilitiesGroup: String = "group.it.twsweb.Crypto-Cloud"
-    var capabilitiesGroupApps: String = "group.com.nextcloud.apps"
+    var capabilitiesGroup: String = "group.vip.hailua.notes"
+    var capabilitiesGroupApps: String = "group.vip.hailua.notes"
 
-    var disableCustomLoginUrl: Bool = false
-    var disableMultiAccount: Bool = false
+    var disableCustomLoginUrl: Bool = true
+    var disableMultiAccount: Bool = true
 }
 
 class NCBrandColor: NSObject {
@@ -40,6 +40,6 @@ class NCBrandColor: NSObject {
         return instance
     }()
 
-    let brandColor: UIColor = UIColor(red: 0.0 / 255.0, green: 130.0 / 255.0, blue: 201.0 / 255.0, alpha: 1.0)
+    let brandColor: UIColor = UIColor(red: 32.0 / 255.0, green: 113.0 / 255.0, blue: 132.0 / 255.0, alpha: 1.0)
     var brandTextColor: UIColor = .white
 }
