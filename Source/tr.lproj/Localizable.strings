@@ -1,0 +1,322 @@
+/* Crash report email body placeholder */
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Lütfen çökme sırasında ne yaptığınızla ilgili olabildiğince fazla ayrıntı verin.>";
+
+/* Support email body placeholder */
+"<Please state your question or problem here>" = "Lütfen sorunuzu ya da sorununuzu buraya yazın";
+
+/* An error message */
+"A server installation could not be found. Check the server address." = "Bir sunucu kurulumu bulunamadı. Lütfen sunucu adresini denetleyin.";
+
+/* Acknowledgements */
+"Acknowledgements" = "Onaylar";
+
+/* Title of alert for adding a category */
+"Add Category" = "Kategori ekle";
+
+/* Item to show all notes */
+"All" = "Tümü";
+
+/* A menu action
+   A menu option for cancelling */
+"Cancel" = "Cancel";
+
+/* Header title, categories */
+"CATEGORIES" = "KATEGORİLER";
+
+/* 'Category' menu item */
+"Category" = "Kategori";
+
+/* Action to change category of a note */
+"Category…" = "Kategori…";
+
+/* Action to change category of a note */
+"Change Category…" = "Kategoriyi değiştir…";
+
+/* An error message */
+"Check username and password." = "Kullanıcı adını ya da parolayı denetleyin.";
+
+/* Crash report email subject */
+"NextcloudNotes Crash Report" = "NextcloudNotes çökme bildirimi";
+
+/* No comment provided by engineer. */
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes son kez başlatıldığında çöktü. Geliştiriciye bir bildirim göndermek ister misiniz?";
+
+/* Support email subject */
+"NextcloudNotes Support Request" = "NextcloudNotes destek isteği";
+
+/* A button title */
+"Connect" = "Bağlan";
+
+/* Status information, connected */
+"Connected to Notes on the server" = "Sunucudaki Notlar ile bağlantı kuruldu";
+
+/* An error message title */
+"Connection failure" = "Bağlantı kurulamadı";
+
+/* Alert view title */
+"Crash Detected" = "Çökme algılandı";
+
+/* Action to delete a note */
+"Delete" = "Sil";
+
+/* A menu action */
+"Delete Note" = "Notu sil";
+
+/* Prompt on alert for adding a category */
+"Enter a name for the new category" = "Yeni kategori için bir ad yazın";
+
+/* The title of an error message */
+"Error Adding Note" = "Not eklenirken sorun çıktı";
+
+/* The title of an error message */
+"Error Deleting Note" = "Not silinirken sorun çıktı";
+
+/* The title of an error message */
+"Error Getting Note" = "Not alınırken sorun çıktı";
+
+/* The title of an error message */
+"Error Syncing Notes" = "Notlar eşitlenirken sorun çıktı";
+
+/* The title of an error message */
+"Error Updating Note" = "Not güncellenirken sorun çıktı";
+
+/* The title of an error message */
+"Error Updating Notes" = "Notlar güncellenirken sorun çıktı";
+
+/* An error message */
+"Failed to connect to a server. Check your settings." = "Bir sunucu ile bağlantı kurulamadı. Ayarlarınızı denetleyin.";
+
+/* Item to show favorite notes */
+"Favorites" = "Sık kullanılanlar";
+
+/* A menu option for plain sharing in html format */
+"HTML" = "HTML";
+
+/* A status label indicating that the user is logged in */
+"Logged In" = "Oturum açıldı";
+
+/* Header title, main */
+"MAIN" = "ANA";
+
+/* A menu option for sharing in markdown format */
+"Markdown" = "Markdown";
+
+/* The title of a new note */
+"New note" = "Yeni not";
+
+/* No comment provided by engineer. */
+"No thanks" = "Hayır teşekkürler";
+
+/* Status information, not connected */
+"Not connected to Notes on a server" = "Bir sunucu üzerindeki Notlar ile bağlantı kurulmamış";
+
+/* A status label indicating that the user is not logged in */
+"Not Logged In" = "Oturum açılmamış";
+
+/* Message about not being logged in */
+"Not logged in" = "Oturum açılmamış";
+
+/* Title of the hint shown when pull-to-refresh cannot sync */
+"Not Synchronized" = "Eşitlenmemiş";
+
+/* Title of alert to change title */
+"Note Title" = "Not başlığı";
+
+/* An error message */
+"Notes could not be found on your server. Make sure it is installed and enabled" = "Sunucunuzda Notlar uygulaması bulunamadı. Lütfen kurulmuş ve kullanıma alınmış olduğundan emin olun.";
+
+/* An error message title */
+"Notes not found" = "Notlar uygulaması bulunamadı";
+
+/* Shown when pull-to-refresh is used in offline mode */
+"Offline Mode is on. Turn it off in Settings to sync." = "Çevrim dışı kip açık. Eşitlemek için ayarlar bölümünden kapatın.";
+
+/* Button, OK */
+"OK" = "Tamam";
+
+/* Title for Open In activity */
+"Open in…" = "Şununla aç…";
+
+/* A menu option for sharing in plain text format */
+"Plain Text" = "Düz yazı";
+
+/* A message
+   A message to check network connection */
+"Please check network connection and login." = "Lütfen ağ bağlantısını denetleyip oturum açın.";
+
+/* A button title */
+"Reconnect" = "Yeniden bağlantı kur";
+
+/* Action to change title of a note
+   Caption of Rename button */
+"Rename" = "Yeniden adlandır";
+
+/* Message of alert to change title */
+"Rename the note" = "Notu yeniden adlandır";
+
+/* Action to change title of a note */
+"Rename…" = "Yeniden adlandır…";
+
+/* A menu option for sharing in rich text format */
+"Rich Text" = "Zengin yazı";
+
+/* Alert title for selecting server brand */
+"Server" = "Sunucu";
+
+/* An error message title */
+"Server not found" = "Sunucu bulunamadı";
+
+/* A message title */
+"Server Reachable" = "Sunucuya erişilebiliyor";
+
+/* Title of a menu with sharing options */
+"Share Note As" = "Notu farklı paylaş";
+
+/* A message */
+"The network connection is working properly." = "Ağ bağlantısı sorunsuz çalışıyor.";
+
+/* An error message */
+"The note does not exist" = "Not bulunamadı";
+
+/* Shown when pull-to-refresh is used without a connection to the server */
+"The server is not reachable." = "Sunucuya erişilemiyor.";
+
+/* An error message */
+"This note is read-only and cannot be deleted." = "Bu not salt okunur ve silinemez.";
+
+/* An error message */
+"This note is read-only. Your changes were not saved." = "Bu not salt okunur. Değişiklikleriniz kaydedilmedi.";
+
+/* Alert message for selecting server brand */
+"Unable to automatically detect type of server.\nPlease select:" = "Sunucu türü otomatik olarak algılanamadı.\nLütfen seçin:";
+
+/* A message title
+   The title of an error message */
+"Unable to Reach Server" = "Sunucuya erişilemedi";
+
+/* An error message title */
+"Unauthorized" = "Kimliği doğrulanmamış";
+
+/* Text displayed for notes not assigned to a category */
+"Uncategorized" = "Kategorisiz";
+
+/* Message with Notes version, product name and version */
+"Using Notes %1$@ on %2$@ %3$@." = "Notlar %1$@ ile %2$@ %3$@ üzerinde.";
+
+/* No comment provided by engineer. */
+"Yes, please!" = "Evet, lütfen!";
+
+/* HUD subtitle when checking server capabilities */
+"Checking server capabilities" = "Sunucu yeterlilikleri denetleniyor";
+
+/* HUD subtitle when checking server settings */
+"Checking server settings" = "Sunucu ayarları denetleniyor";
+
+/* HUD subtitle when checking server status */
+"Checking server status" = "Sunucu durumu denetleniyor";
+
+/* No comment provided by engineer. */
+"Connection error" = "Bağlantı sorunu";
+
+/* No comment provided by engineer. */
+"Do you want to connect to the server anyway?" = "Yine de sunucu ile bağlantı kurulsun mu?";
+
+/* An error message title */
+"Error" = "Hata";
+
+/* No comment provided by engineer. */
+"No" = "Hayır";
+
+/* Title of alert to change notes folder */
+"Notes Folder" = "Notlar klasörü";
+
+/* A menu option for sharing in pdf format */
+"PDF" = "PDF";
+
+/* Caption of Save button */
+"Save" = "Kaydet";
+
+/* No comment provided by engineer. */
+"The certificate for this server is invalid" = "Bu sunucu üzerindeki sertifika geçersiz";
+
+/* No comment provided by engineer. */
+"View Certificate" = "Sertifikayı görüntüle";
+
+/* No comment provided by engineer. */
+"Yes" = "Evet";
+
+// NEXTCLOUD
+"Select the account to add"   = "Eklenecek hesabı seçin";
+
+"Notes" = "Notlar";
+
+"Cancel" = "Cancel";
+"Scan QR Code" = "Kare kodu tara";
+"Close" = "Kapat";
+"Server Address" = "Sunucu adresi";
+"The address of your Nextcloud web interface when you open it in your browser." = "Nextcloud internet arayüzü için tarayıcınızda açacağınız adres.";
+"The entered server address is invalid." = "Yazılan sunucu adresi geçersiz.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Bu aygıtta diğer uygulamalarımızın hesapları bulundu. Bunlardan birini eklemek ister misiniz?";
+"Shared Accounts" = "Paylaşılmış hesaplar";
+
+// SettingsView
+"Account" = "Hesap";
+"Log Out" = "Oturumu kapat";
+"Synchronization" = "Eşitleme";
+"Synchronize on Start" = "Başlangıçta eşitlensin";
+"Offline Mode" = "Çevrim dışı kipi";
+"Server Settings" = "Sunucu ayarları";
+"Notes Path" = "Notlar yolu";
+"Internal Editor" = "İç düzenleyici";
+"File Extension" = "Dosya uzantısı";
+"About This App" = "Bu uygulama hakkında";
+"Client Version" = "İstemci sürümü";
+"Server Version" = "Sunucu sürümü";
+"Privacy and Legal Policy" = "Gizlilik ve Yasal İlkeler";
+"Show Source Code on GitHub" = "GitHub üzerindeki kaynak kodunu görüntüle";
+"Logout" = "Oturumu kapat";
+"Are you sure you want to log out?" = "Oturumu kapatmak istediğinize emin misiniz?";
+"Enter a name for the folder where notes should be saved on the server" = "Notların sunucuda kaydedileceği klasörün adını yazın";
+"Settings" = "Ayarlar";
+
+/* Onboarding title. The placeholder is the app name. */
+"Welcome to %@" = "%@ uygulamasına hoş geldiniz";
+
+/* Onboarding feature title. */
+"Your Data, Your Control" = "Verileriniz sizde, denetim sizde";
+
+/* Onboarding feature description. */
+"Keep your data secure and under your control." = "Verilerinizi güvende ve denetiminiz altında tutun.";
+
+/* Onboarding feature title. */
+"Secure Collaboration" = "Güvenli iş birliği";
+
+/* Onboarding feature description. */
+"Work together and exchange files securely." = "Birlikte çalışın ve güvenle dosya alışverişinde bulunun.";
+
+/* Onboarding feature title. */
+"Always in Sync" = "Her zaman eşitlenir";
+
+/* Onboarding feature description. */
+"Your notes stay up to date across all your devices." = "Notlarınız tüm aygıtlarınızda güncel kalır.";
+
+/* Onboarding feature title. */
+"Works Offline" = "Çevrim dışı çalışabilir";
+
+/* Onboarding feature description. */
+"Keep writing even without a connection." = "Bağlantı olmadan bile yazmayı sürdürün.";
+
+/* Accessibility label of the button with more note actions */
+"More" = "Diğer";
+
+/* Action to preview a note */
+"Preview" = "Ön izleme";
+
+/* Action to share a note */
+"Share" = "Paylaş";
+
+/* Direct editing failure followed by the underlying error */
+"Cannot open file for direct editing: %@" = "Dosya doğrudan düzenlenmek üzere açılamadı: %@";
+
+/* Action offered when the collaborative editor fails to load */
+"Switch to Internal Editor" = "İç düzenleyiciye geç";

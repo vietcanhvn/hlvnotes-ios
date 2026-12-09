@@ -1,0 +1,20 @@
+/* 
+  Root.strings
+  iOCNotes
+
+  Created by Peter Hedlund on 6/22/14.
+  Copyright (c) 2014 Peter Hedlund. All rights reserved.
+*/
+"About" = "Über";
+
+"Acknowledgements" = "Danksagungen";
+
+"Advanced Settings" = "Erweiterte Einstellungen";
+
+"Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "Achtung: Das Aktivieren dieser Option entfernt alle lokalen Notizen. Nicht synchronisierte Änderungen gehen verloren. Verwenden Sie diesen Schalter nur, wenn Probleme auftreten.";
+
+"Reset local notes database" = "Lokale Notizen-Datenbank zurücksetzen";
+
+"Third-party licenses" = "Lizenzen von Drittanbietern";
+
+"Version" = "Version";

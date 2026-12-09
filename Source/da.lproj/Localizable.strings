@@ -1,0 +1,322 @@
+/* Crash report email body placeholder */
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Angiv så mange detaljer som muligt om, hvad du lavede, da nedbrudet opstod.>";
+
+/* Support email body placeholder */
+"<Please state your question or problem here>" = "Skriv dit spørgsmål eller problem her";
+
+/* An error message */
+"A server installation could not be found. Check the server address." = "En serverinstallation kunne ikke findes. Tjek serveradressen.";
+
+/* Acknowledgements */
+"Acknowledgements" = "Tak til";
+
+/* Title of alert for adding a category */
+"Add Category" = "Tilføj kategori";
+
+/* Item to show all notes */
+"All" = "Alle";
+
+/* A menu action
+   A menu option for cancelling */
+"Cancel" = "Annuller";
+
+/* Header title, categories */
+"CATEGORIES" = "KATEGORIER";
+
+/* 'Category' menu item */
+"Category" = "Kategori";
+
+/* Action to change category of a note */
+"Category…" = "Kategori…";
+
+/* Action to change category of a note */
+"Change Category…" = "Skift kategori…";
+
+/* An error message */
+"Check username and password." = "Kontroller brugernavn og adgangskode.";
+
+/* Crash report email subject */
+"NextcloudNotes Crash Report" = "NextcloudNotes-nedbrudsrapport";
+
+/* No comment provided by engineer. */
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes gik ned, sidste gang appen blev startet. Vil du sende en rapport til udvikleren?";
+
+/* Support email subject */
+"NextcloudNotes Support Request" = "NextcloudNotes-supportanmodning";
+
+/* A button title */
+"Connect" = "Forbind";
+
+/* Status information, connected */
+"Connected to Notes on the server" = "Forbundet til Noter på serveren";
+
+/* An error message title */
+"Connection failure" = "Forbindelsesfejl";
+
+/* Alert view title */
+"Crash Detected" = "Nedbrud registreret";
+
+/* Action to delete a note */
+"Delete" = "Slet";
+
+/* A menu action */
+"Delete Note" = "Slet note";
+
+/* Prompt on alert for adding a category */
+"Enter a name for the new category" = "Indtast et navn på den nye kategori";
+
+/* The title of an error message */
+"Error Adding Note" = "Fejl ved tilføjelse af note";
+
+/* The title of an error message */
+"Error Deleting Note" = "Fejl ved sletning af note";
+
+/* The title of an error message */
+"Error Getting Note" = "Fejl ved hentning af note";
+
+/* The title of an error message */
+"Error Syncing Notes" = "Fejl ved synkronisering af noter";
+
+/* The title of an error message */
+"Error Updating Note" = "Fejl under opdatering af note";
+
+/* The title of an error message */
+"Error Updating Notes" = "Fejl ved opdatering af noter";
+
+/* An error message */
+"Failed to connect to a server. Check your settings." = "Kunne ikke oprette forbindelse til en server. Kontroller dine indstillinger.";
+
+/* Item to show favorite notes */
+"Favorites" = "Favoritter";
+
+/* A menu option for plain sharing in html format */
+"HTML" = "HTML";
+
+/* A status label indicating that the user is logged in */
+"Logged In" = "Logget ind";
+
+/* Header title, main */
+"MAIN" = "MAIN";
+
+/* A menu option for sharing in markdown format */
+"Markdown" = "Markdown";
+
+/* The title of a new note */
+"New note" = "Ny note";
+
+/* No comment provided by engineer. */
+"No thanks" = "Nej tak";
+
+/* Status information, not connected */
+"Not connected to Notes on a server" = "Ikke forbundet til Noter på en server";
+
+/* A status label indicating that the user is not logged in */
+"Not Logged In" = "Ikke logget ind";
+
+/* Message about not being logged in */
+"Not logged in" = "Ikke logget ind";
+
+/* Title of the hint shown when pull-to-refresh cannot sync */
+"Not Synchronized" = "Ikke synkroniseret";
+
+/* Title of alert to change title */
+"Note Title" = "Notens titel";
+
+/* An error message */
+"Notes could not be found on your server. Make sure it is installed and enabled" = "Noter blev ikke fundet på din server. Sørg for, at appen er installeret og aktiveret";
+
+/* An error message title */
+"Notes not found" = "Noter blev ikke fundet";
+
+/* Shown when pull-to-refresh is used in offline mode */
+"Offline Mode is on. Turn it off in Settings to sync." = "Offlinetilstand er slået til. Slå den fra i Indstillinger for at synkronisere.";
+
+/* Button, OK */
+"OK" = "OK";
+
+/* Title for Open In activity */
+"Open in…" = "Åbn i…";
+
+/* A menu option for sharing in plain text format */
+"Plain Text" = "Almindelig tekst";
+
+/* A message
+   A message to check network connection */
+"Please check network connection and login." = "Tjek netværksforbindelsen, og log ind.";
+
+/* A button title */
+"Reconnect" = "Tilslut igen";
+
+/* Action to change title of a note
+   Caption of Rename button */
+"Rename" = "Omdøb";
+
+/* Message of alert to change title */
+"Rename the note" = "Omdøb noten";
+
+/* Action to change title of a note */
+"Rename…" = "Omdøb…";
+
+/* A menu option for sharing in rich text format */
+"Rich Text" = "Formateret tekst";
+
+/* Alert title for selecting server brand */
+"Server" = "Server";
+
+/* An error message title */
+"Server not found" = "Serveren blev ikke fundet";
+
+/* A message title */
+"Server Reachable" = "Serveren kan nås";
+
+/* Title of a menu with sharing options */
+"Share Note As" = "Del note som";
+
+/* A message */
+"The network connection is working properly." = "Netværksforbindelsen fungerer korrekt.";
+
+/* An error message */
+"The note does not exist" = "Noten findes ikke";
+
+/* Shown when pull-to-refresh is used without a connection to the server */
+"The server is not reachable." = "Serveren kan ikke nås.";
+
+/* An error message */
+"This note is read-only and cannot be deleted." = "Denne note er skrivebeskyttet og kan ikke slettes.";
+
+/* An error message */
+"This note is read-only. Your changes were not saved." = "Denne note er skrivebeskyttet. Dine ændringer blev ikke gemt.";
+
+/* Alert message for selecting server brand */
+"Unable to automatically detect type of server.\nPlease select:" = "Kan ikke registrere servertypen automatisk.\nVælg:";
+
+/* A message title
+   The title of an error message */
+"Unable to Reach Server" = "Kan ikke nå serveren";
+
+/* An error message title */
+"Unauthorized" = "Ingen adgang";
+
+/* Text displayed for notes not assigned to a category */
+"Uncategorized" = "Uden kategori";
+
+/* Message with Notes version, product name and version */
+"Using Notes %1$@ on %2$@ %3$@." = "Bruger Noter %1$@ på %2$@ %3$@.";
+
+/* No comment provided by engineer. */
+"Yes, please!" = "Ja tak!";
+
+/* HUD subtitle when checking server capabilities */
+"Checking server capabilities" = "Kontrollerer serverens funktioner";
+
+/* HUD subtitle when checking server settings */
+"Checking server settings" = "Kontrollerer serverindstillinger";
+
+/* HUD subtitle when checking server status */
+"Checking server status" = "Kontrollerer serverstatus";
+
+/* No comment provided by engineer. */
+"Connection error" = "Forbindelsesfejl";
+
+/* No comment provided by engineer. */
+"Do you want to connect to the server anyway?" = "Vil du alligevel oprette forbindelse til serveren?";
+
+/* An error message title */
+"Error" = "Fejl";
+
+/* No comment provided by engineer. */
+"No" = "Nej";
+
+/* Title of alert to change notes folder */
+"Notes Folder" = "Mappe til noter";
+
+/* A menu option for sharing in pdf format */
+"PDF" = "PDF";
+
+/* Caption of Save button */
+"Save" = "Gem";
+
+/* No comment provided by engineer. */
+"The certificate for this server is invalid" = "Certifikatet for denne server er ugyldigt";
+
+/* No comment provided by engineer. */
+"View Certificate" = "Se certifikat";
+
+/* No comment provided by engineer. */
+"Yes" = "Ja";
+
+// NEXTCLOUD
+"Select the account to add"   = "Vælg den konto, der skal tilføjes";
+
+"Notes" = "Noter";
+
+"Cancel" = "Annuller";
+"Scan QR Code" = "Scan QR-kode";
+"Close" = "Luk";
+"Server Address" = "Serveradresse";
+"The address of your Nextcloud web interface when you open it in your browser." = "Adressen på din Nextcloud-webgrænseflade, når du åbner den i din browser.";
+"The entered server address is invalid." = "Den indtastede serveradresse er ugyldig.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Der blev fundet konti fra vores andre apps på denne enhed. Vil du tilføje en af dem?";
+"Shared Accounts" = "Delte konti";
+
+// SettingsView
+"Account" = "Konto";
+"Log Out" = "Log ud";
+"Synchronization" = "Synkronisering";
+"Synchronize on Start" = "Synkroniser ved start";
+"Offline Mode" = "Offlinetilstand";
+"Server Settings" = "Serverindstillinger";
+"Notes Path" = "Sti til noter";
+"Internal Editor" = "Intern editor";
+"File Extension" = "Filendelse";
+"About This App" = "Om denne app";
+"Client Version" = "Klientversion";
+"Server Version" = "Serverversion";
+"Privacy and Legal Policy" = "Privatlivspolitik og juridiske oplysninger";
+"Show Source Code on GitHub" = "Vis kildekode på GitHub";
+"Logout" = "Log ud";
+"Are you sure you want to log out?" = "Er du sikker på, at du vil logge ud?";
+"Enter a name for the folder where notes should be saved on the server" = "Indtast et navn på mappen, hvor noterne skal gemmes på serveren";
+"Settings" = "Indstillinger";
+
+/* Onboarding title. The placeholder is the app name. */
+"Welcome to %@" = "Velkommen til %@";
+
+/* Onboarding feature title. */
+"Your Data, Your Control" = "Dine data, din kontrol";
+
+/* Onboarding feature description. */
+"Keep your data secure and under your control." = "Hold dine data sikre og under din kontrol.";
+
+/* Onboarding feature title. */
+"Secure Collaboration" = "Sikkert samarbejde";
+
+/* Onboarding feature description. */
+"Work together and exchange files securely." = "Arbejd sammen, og udveksl filer sikkert.";
+
+/* Onboarding feature title. */
+"Always in Sync" = "Altid synkroniseret";
+
+/* Onboarding feature description. */
+"Your notes stay up to date across all your devices." = "Dine noter er opdaterede på alle dine enheder.";
+
+/* Onboarding feature title. */
+"Works Offline" = "Virker offline";
+
+/* Onboarding feature description. */
+"Keep writing even without a connection." = "Skriv videre, også uden forbindelse.";
+
+/* Accessibility label of the button with more note actions */
+"More" = "Mere";
+
+/* Action to preview a note */
+"Preview" = "Forhåndsvis";
+
+/* Action to share a note */
+"Share" = "Del";
+
+/* Direct editing failure followed by the underlying error */
+"Cannot open file for direct editing: %@" = "Filen kan ikke åbnes til direkte redigering: %@";
+
+/* Action offered when the collaborative editor fails to load */
+"Switch to Internal Editor" = "Skift til intern editor";

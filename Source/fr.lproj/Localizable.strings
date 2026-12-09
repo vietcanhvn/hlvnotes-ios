@@ -1,0 +1,322 @@
+/* Crash report email body placeholder */
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "< Fournissez autant de détails que possible sur ce que vous faisiez lorsque le plantage s'est produit. >";
+
+/* Support email body placeholder */
+"<Please state your question or problem here>" = "Veuillez formuler votre question ou votre problème ici";
+
+/* An error message */
+"A server installation could not be found. Check the server address." = "Le serveur d'installation n'a pas été trouvé. Vérifiez l'adresse du serveur.";
+
+/* Acknowledgements */
+"Acknowledgements" = "Remerciements";
+
+/* Title of alert for adding a category */
+"Add Category" = "Ajouter une catégorie";
+
+/* Item to show all notes */
+"All" = "Tout";
+
+/* A menu action
+   A menu option for cancelling */
+"Cancel" = "Cancel";
+
+/* Header title, categories */
+"CATEGORIES" = "CATEGORIES";
+
+/* 'Category' menu item */
+"Category" = "Catégorie";
+
+/* Action to change category of a note */
+"Category…" = "Catégorie...";
+
+/* Action to change category of a note */
+"Change Category…" = "Changer la catégorie";
+
+/* An error message */
+"Check username and password." = "Vérifier l'identifiant et le mot de passe.";
+
+/* Crash report email subject */
+"NextcloudNotes Crash Report" = "Rapport d'incident de Nextcloud Notes";
+
+/* No comment provided by engineer. */
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "Nextcloud Notes a planté la dernière fois qu'il a été lancé. Voulez-vous envoyer un rapport au développeur ?";
+
+/* Support email subject */
+"NextcloudNotes Support Request" = "Demande de support Nextcloud Notes";
+
+/* A button title */
+"Connect" = "Se connecter";
+
+/* Status information, connected */
+"Connected to Notes on the server" = "Connecté à Notes sur le serveur";
+
+/* An error message title */
+"Connection failure" = "Échec de la connexion";
+
+/* Alert view title */
+"Crash Detected" = "Crash détecté";
+
+/* Action to delete a note */
+"Delete" = "Supprimé";
+
+/* A menu action */
+"Delete Note" = "Supprimer la note";
+
+/* Prompt on alert for adding a category */
+"Enter a name for the new category" = "Saisir un nom pour la nouvelle catégorie";
+
+/* The title of an error message */
+"Error Adding Note" = "Erreur lors de l'ajout de la note";
+
+/* The title of an error message */
+"Error Deleting Note" = "Erreur lors de la suppression de la note";
+
+/* The title of an error message */
+"Error Getting Note" = "Erreur lors de l'obtention de la note";
+
+/* The title of an error message */
+"Error Syncing Notes" = "Erreur lors de la synchronisation des notes";
+
+/* The title of an error message */
+"Error Updating Note" = "Erreur lors de la mise à jour de la note";
+
+/* The title of an error message */
+"Error Updating Notes" = "Erreur lors de la mise à jour des notes";
+
+/* An error message */
+"Failed to connect to a server. Check your settings." = "Impossible de se connecter au serveur. Veuillez vérifier vos paramètres.";
+
+/* Item to show favorite notes */
+"Favorites" = "Favoris";
+
+/* A menu option for plain sharing in html format */
+"HTML" = "HTML";
+
+/* A status label indicating that the user is logged in */
+"Logged In" = "Connecté";
+
+/* Header title, main */
+"MAIN" = "PRINCIPAL";
+
+/* A menu option for sharing in markdown format */
+"Markdown" = "Markdown";
+
+/* The title of a new note */
+"New note" = "Nouvelle note";
+
+/* No comment provided by engineer. */
+"No thanks" = "Non merci";
+
+/* Status information, not connected */
+"Not connected to Notes on a server" = "Non connecté à Notes sur un serveur";
+
+/* A status label indicating that the user is not logged in */
+"Not Logged In" = "Non connecté";
+
+/* Message about not being logged in */
+"Not logged in" = "Non connecté";
+
+/* Title of the hint shown when pull-to-refresh cannot sync */
+"Not Synchronized" = "Non synchronisé";
+
+/* Title of alert to change title */
+"Note Title" = "Titre de la note";
+
+/* An error message */
+"Notes could not be found on your server. Make sure it is installed and enabled" = "Notes est introuvable sur votre serveur. Assurez-vous qu'elle est installée et activée.";
+
+/* An error message title */
+"Notes not found" = "Note non trouvée";
+
+/* Shown when pull-to-refresh is used in offline mode */
+"Offline Mode is on. Turn it off in Settings to sync." = "Le mode hors connexion est actif. Désactivez-le pour synchroniser.";
+
+/* Button, OK */
+"OK" = "Ok";
+
+/* Title for Open In activity */
+"Open in…" = "Ouvrir avec...";
+
+/* A menu option for sharing in plain text format */
+"Plain Text" = "Texte brut";
+
+/* A message
+   A message to check network connection */
+"Please check network connection and login." = "Veuillez vérifier la connexion réseau et la connexion.";
+
+/* A button title */
+"Reconnect" = "Se reconnecter";
+
+/* Action to change title of a note
+   Caption of Rename button */
+"Rename" = "Renommer";
+
+/* Message of alert to change title */
+"Rename the note" = "Renommer la note";
+
+/* Action to change title of a note */
+"Rename…" = "Renommer...";
+
+/* A menu option for sharing in rich text format */
+"Rich Text" = "Texte enrichi";
+
+/* Alert title for selecting server brand */
+"Server" = "Serveur";
+
+/* An error message title */
+"Server not found" = "Serveur non trouvé";
+
+/* A message title */
+"Server Reachable" = "Serveur accessible";
+
+/* Title of a menu with sharing options */
+"Share Note As" = "Partager la note comme";
+
+/* A message */
+"The network connection is working properly." = "La connexion réseau fonctionne correctement.";
+
+/* An error message */
+"The note does not exist" = "La note n'existes pas";
+
+/* Shown when pull-to-refresh is used without a connection to the server */
+"The server is not reachable." = "Le serveur est inaccessible.";
+
+/* An error message */
+"This note is read-only and cannot be deleted." = "Cette note est en lecture seule et ne peut pas être supprimée.";
+
+/* An error message */
+"This note is read-only. Your changes were not saved." = "Cette note est en lecture seule. Vos modifications n'ont pas été enregistrées.";
+
+/* Alert message for selecting server brand */
+"Unable to automatically detect type of server.\nPlease select:" = "Impossible de détecter automatiquement le type de serveur.\nVeuillez sélectionner :";
+
+/* A message title
+   The title of an error message */
+"Unable to Reach Server" = "Impossible d'atteindre le serveur";
+
+/* An error message title */
+"Unauthorized" = "Interdit";
+
+/* Text displayed for notes not assigned to a category */
+"Uncategorized" = "Non catégorisé";
+
+/* Message with Notes version, product name and version */
+"Using Notes %1$@ on %2$@ %3$@." = "Utilisant Notes %1$@ sur %2$@ %3$@.";
+
+/* No comment provided by engineer. */
+"Yes, please!" = "Oui, s'il vous plaît !";
+
+/* HUD subtitle when checking server capabilities */
+"Checking server capabilities" = "Vérification des capacités serveur";
+
+/* HUD subtitle when checking server settings */
+"Checking server settings" = "Vérification des paramètres du serveur";
+
+/* HUD subtitle when checking server status */
+"Checking server status" = "Vérification de l'état du serveur";
+
+/* No comment provided by engineer. */
+"Connection error" = "Erreur de connexion";
+
+/* No comment provided by engineer. */
+"Do you want to connect to the server anyway?" = "Souhaitez-vous quand même vous connecter au serveur ?";
+
+/* An error message title */
+"Error" = "Erreur";
+
+/* No comment provided by engineer. */
+"No" = "Non";
+
+/* Title of alert to change notes folder */
+"Notes Folder" = "Dossier des Notes";
+
+/* A menu option for sharing in pdf format */
+"PDF" = "PDF";
+
+/* Caption of Save button */
+"Save" = "Enregistrer";
+
+/* No comment provided by engineer. */
+"The certificate for this server is invalid" = "Le certificat pour ce serveur n’est pas valable";
+
+/* No comment provided by engineer. */
+"View Certificate" = "Voir le certificat";
+
+/* No comment provided by engineer. */
+"Yes" = "Oui";
+
+// NEXTCLOUD
+"Select the account to add"   = "Sélectionner le compte à ajouter";
+
+"Notes" = "Notes";
+
+"Cancel" = "Cancel";
+"Scan QR Code" = "Scanner le QR code";
+"Close" = "Fermer";
+"Server Address" = "Adresse du serveur";
+"The address of your Nextcloud web interface when you open it in your browser." = "L'adresse de votre interface Nextcloud quand vous l'ouvrez dans votre navigateur.";
+"The entered server address is invalid." = "L'adresse du serveur saisie n'est pas valide.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Des comptes provenant de nos autres applications ont été trouvés sur cet appareil. Souhaitez-vous en ajouter un ?";
+"Shared Accounts" = "Comptes partagés";
+
+// SettingsView
+"Account" = "Compte";
+"Log Out" = "Déconnexion";
+"Synchronization" = "Synchronisation";
+"Synchronize on Start" = "Synchroniser au démarrage";
+"Offline Mode" = "Mode hors connexion";
+"Server Settings" = "Paramètres du serveur";
+"Notes Path" = "Chemin d'accès des notes";
+"Internal Editor" = "Editeur interne";
+"File Extension" = "Extension de fichier";
+"About This App" = "A propos de cette application";
+"Client Version" = "Version du client";
+"Server Version" = "Version du serveur";
+"Privacy and Legal Policy" = "Politique de confidentialité et juridique";
+"Show Source Code on GitHub" = "Voir le code source sur GitHub";
+"Logout" = "Déconnexion";
+"Are you sure you want to log out?" = "Êtes-vous sûr de vouloir vous déconnecter ?";
+"Enter a name for the folder where notes should be saved on the server" = "Entrez un nom pour le dossier où les notes seront sauvegardées sur le serveur.";
+"Settings" = "Paramètres";
+
+/* Onboarding title. The placeholder is the app name. */
+"Welcome to %@" = "Bienvenue dans %@";
+
+/* Onboarding feature title. */
+"Your Data, Your Control" = "Vos données, votre contrôle";
+
+/* Onboarding feature description. */
+"Keep your data secure and under your control." = "Gardez vos données en sécurité et sous votre contrôle.";
+
+/* Onboarding feature title. */
+"Secure Collaboration" = "Collaboration sécurisée";
+
+/* Onboarding feature description. */
+"Work together and exchange files securely." = "Travaillez ensemble et échangez des fichiers en toute sécurité.";
+
+/* Onboarding feature title. */
+"Always in Sync" = "Toujours synchronisées";
+
+/* Onboarding feature description. */
+"Your notes stay up to date across all your devices." = "Vos notes restent à jour sur tous vos appareils.";
+
+/* Onboarding feature title. */
+"Works Offline" = "Fonctionne hors connexion";
+
+/* Onboarding feature description. */
+"Keep writing even without a connection." = "Continuez à écrire même sans connexion.";
+
+/* Accessibility label of the button with more note actions */
+"More" = "Plus";
+
+/* Action to preview a note */
+"Preview" = "Aperçu";
+
+/* Action to share a note */
+"Share" = "Partager";
+
+/* Direct editing failure followed by the underlying error */
+"Cannot open file for direct editing: %@" = "Impossible d’ouvrir le fichier pour une modification directe : %@";
+
+/* Action offered when the collaborative editor fails to load */
+"Switch to Internal Editor" = "Passer à l’éditeur interne";

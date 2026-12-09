@@ -1,0 +1,7 @@
+// Build settings for the whole project.
+
+CURRENT_PROJECT_VERSION = 2
+ENABLE_USER_SCRIPT_SANDBOXING = NO
+INFOPLIST_KEY_NSHumanReadableCopyright = © 2026 HaiLua.VIP – based on Nextcloud Notes (GPLv3)
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+PRODUCT_BUNDLE_IDENTIFIER = vip.hailua.notes

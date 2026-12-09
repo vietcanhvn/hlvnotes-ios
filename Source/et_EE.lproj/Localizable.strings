@@ -1,0 +1,322 @@
+/* Crash report email body placeholder */
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Palun jaga võimalikult palju teavet selle kohta, mida sa tegid, kui see rakenduse kokkujooksmine juhtus.>";
+
+/* Support email body placeholder */
+"<Please state your question or problem here>" = "Palun kirjelda siin oma küsimust või probleemi";
+
+/* An error message */
+"A server installation could not be found. Check the server address." = "Serveri paigaldust ei leidu. Palun kontrolli serveri aadressi õigsust.";
+
+/* Acknowledgements */
+"Acknowledgements" = "Tänuavaldused";
+
+/* Title of alert for adding a category */
+"Add Category" = "Lisa kategooria";
+
+/* Item to show all notes */
+"All" = "Kõik";
+
+/* A menu action
+   A menu option for cancelling */
+"Cancel" = "Katkesta";
+
+/* Header title, categories */
+"CATEGORIES" = "KATEGOORIAD";
+
+/* 'Category' menu item */
+"Category" = "Kategooriad";
+
+/* Action to change category of a note */
+"Category…" = "Kategooria…";
+
+/* Action to change category of a note */
+"Change Category…" = "Muuda kategooriat…";
+
+/* An error message */
+"Check username and password." = "Kontrolli kasutajanime ja salasõna.";
+
+/* Crash report email subject */
+"NextcloudNotes Crash Report" = "Kokkujooksmise aruanne: NextcloudNotes";
+
+/* No comment provided by engineer. */
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes ehk Märkmete rakendus jooksis viimasel käivitamisel kokku. Kas sa sooviksid arendajale selle kohta aruande saata?";
+
+/* Support email subject */
+"NextcloudNotes Support Request" = "Kasutajatoe päring: NextcloudNotes";
+
+/* A button title */
+"Connect" = "Ühenda";
+
+/* Status information, connected */
+"Connected to Notes on the server" = "Ühendatud märkmete rakendusega serveris";
+
+/* An error message title */
+"Connection failure" = "Ühenduse viga";
+
+/* Alert view title */
+"Crash Detected" = "Tuvastasin rakenduse kokkujooksmise";
+
+/* Action to delete a note */
+"Delete" = "Kustuta";
+
+/* A menu action */
+"Delete Note" = "Kustuta märge";
+
+/* Prompt on alert for adding a category */
+"Enter a name for the new category" = "Sisesta uue kategooria nimi";
+
+/* The title of an error message */
+"Error Adding Note" = "Viga märkme lisamisel";
+
+/* The title of an error message */
+"Error Deleting Note" = "Viga märkme kustutamisel";
+
+/* The title of an error message */
+"Error Getting Note" = "Viga märkme laadimisel";
+
+/* The title of an error message */
+"Error Syncing Notes" = "Viga märkmete sünkroniseerimisel";
+
+/* The title of an error message */
+"Error Updating Note" = "Viga märkme uuendamisel";
+
+/* The title of an error message */
+"Error Updating Notes" = "Viga märkmete uuendamisel";
+
+/* An error message */
+"Failed to connect to a server. Check your settings." = "Ei õnnestu luua ühendust serveriga. Palun kontrolli oma seadistusi.";
+
+/* Item to show favorite notes */
+"Favorites" = "Lemmikud";
+
+/* A menu option for plain sharing in html format */
+"HTML" = "HTML";
+
+/* A status label indicating that the user is logged in */
+"Logged In" = "Sisselogitud";
+
+/* Header title, main */
+"MAIN" = "PÕHILINE";
+
+/* A menu option for sharing in markdown format */
+"Markdown" = "Markdown";
+
+/* The title of a new note */
+"New note" = "Uus märge";
+
+/* No comment provided by engineer. */
+"No thanks" = "Tänan, ei";
+
+/* Status information, not connected */
+"Not connected to Notes on a server" = "Pole ühendatud märkmete rakendusega serveris";
+
+/* A status label indicating that the user is not logged in */
+"Not Logged In" = "Pole sisse logitud";
+
+/* Message about not being logged in */
+"Not logged in" = "Pole sisse logitud";
+
+/* Title of the hint shown when pull-to-refresh cannot sync */
+"Not Synchronized" = "Pole sünkroonis";
+
+/* Title of alert to change title */
+"Note Title" = "Märkme pealkiri";
+
+/* An error message */
+"Notes could not be found on your server. Make sure it is installed and enabled" = "Märkmete rakendust ei õnnestunud serverist leida. Palun kontrolli, et ta oleks paigaldatud ja sisse lülitatud.";
+
+/* An error message title */
+"Notes not found" = "Märkmete rakendust ei leidu";
+
+/* Shown when pull-to-refresh is used in offline mode */
+"Offline Mode is on. Turn it off in Settings to sync." = "Vallasrežiim on lülitatud sisse. Sünkroonimiseks lülita ta seadistustest välja.";
+
+/* Button, OK */
+"OK" = "Sobib";
+
+/* Title for Open In activity */
+"Open in…" = "Ava rakenduses…";
+
+/* A menu option for sharing in plain text format */
+"Plain Text" = "Vormindamata tekst";
+
+/* A message
+   A message to check network connection */
+"Please check network connection and login." = "Palun kontrolli võrguühendust ja kasutajanime.";
+
+/* A button title */
+"Reconnect" = "Ühenda uuesti";
+
+/* Action to change title of a note
+   Caption of Rename button */
+"Rename" = "Muuda nime";
+
+/* Message of alert to change title */
+"Rename the note" = "Muuda märkme nime";
+
+/* Action to change title of a note */
+"Rename…" = "Muuda nime…";
+
+/* A menu option for sharing in rich text format */
+"Rich Text" = "Vormindatud tekst";
+
+/* Alert title for selecting server brand */
+"Server" = "Server";
+
+/* An error message title */
+"Server not found" = "Serverit ei leidu";
+
+/* A message title */
+"Server Reachable" = "Server on saadaval";
+
+/* Title of a menu with sharing options */
+"Share Note As" = "Jaga märget kui";
+
+/* A message */
+"The network connection is working properly." = "Võrguühendus ei toimi korralikult.";
+
+/* An error message */
+"The note does not exist" = "Märget pole olemas";
+
+/* Shown when pull-to-refresh is used without a connection to the server */
+"The server is not reachable." = "See server pole leitav";
+
+/* An error message */
+"This note is read-only and cannot be deleted." = "See märge on vaid lugemiseks ja seda ei saa kustutada.";
+
+/* An error message */
+"This note is read-only. Your changes were not saved." = "See märge on vaid lugemiseks. Sinu muudatused jäid salvestamata.";
+
+/* Alert message for selecting server brand */
+"Unable to automatically detect type of server.\nPlease select:" = "Pole võimalik serveri tüüpi automaatselt tuvastada.\nPalun vali:";
+
+/* A message title
+   The title of an error message */
+"Unable to Reach Server" = "Server pole saadaval";
+
+/* An error message title */
+"Unauthorized" = "Pole lubatud";
+
+/* Text displayed for notes not assigned to a category */
+"Uncategorized" = "Kategooria on märkimata";
+
+/* Message with Notes version, product name and version */
+"Using Notes %1$@ on %2$@ %3$@." = "Kasutusel on Märkmete rakendus %@ serveris %@, %@.";
+
+/* No comment provided by engineer. */
+"Yes, please!" = "Jah, palun!";
+
+/* HUD subtitle when checking server capabilities */
+"Checking server capabilities" = "Kontrollin serveri võimalusi";
+
+/* HUD subtitle when checking server settings */
+"Checking server settings" = "Kontrollin serveri seadistusi";
+
+/* HUD subtitle when checking server status */
+"Checking server status" = "Kontrollin serveri olekut";
+
+/* No comment provided by engineer. */
+"Connection error" = "Ühenduse viga";
+
+/* No comment provided by engineer. */
+"Do you want to connect to the server anyway?" = "Kas sa ikkagi soovid luua ühendust serveriga?";
+
+/* An error message title */
+"Error" = "Viga";
+
+/* No comment provided by engineer. */
+"No" = "Ei";
+
+/* Title of alert to change notes folder */
+"Notes Folder" = "Märkmete kaust";
+
+/* A menu option for sharing in pdf format */
+"PDF" = "PDF-fail";
+
+/* Caption of Save button */
+"Save" = "Salvesta";
+
+/* No comment provided by engineer. */
+"The certificate for this server is invalid" = "Selle serveri sertifikaat pole kehtiv";
+
+/* No comment provided by engineer. */
+"View Certificate" = "Vaata sertifikaati";
+
+/* No comment provided by engineer. */
+"Yes" = "Jah";
+
+// NEXTCLOUD
+"Select the account to add"   = "Vali lisatav kasutajakonto";
+
+"Notes" = "Märkmed";
+
+"Cancel" = "Katkesta";
+"Scan QR Code" = "Skaneeri QR-koodi";
+"Close" = "Sulge";
+"Server Address" = "Serveri aadress";
+"The address of your Nextcloud web interface when you open it in your browser." = "Nextcloudi kasutajaliidese veebiaadress, kui sa avad ta veebibrauseris.";
+"The entered server address is invalid." = "Sisestatud serveri aadress on vigane.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Selles seadmes leidub teiste rakenduste kasutajakontode andmeid. Kas sa soovid neist mõne lisada?";
+"Shared Accounts" = "Jagatud kasutajakontod";
+
+// SettingsView
+"Account" = "Kasutajakonto";
+"Log Out" = "Logi välja";
+"Synchronization" = "Sünkroonimine";
+"Synchronize on Start" = "Sünkrooni käivitamisel";
+"Offline Mode" = "Vallasrežiim";
+"Server Settings" = "Serveri seadistused";
+"Notes Path" = "Märkmete asukoht";
+"Internal Editor" = "Sisseehitatud tekstitoimeti";
+"File Extension" = "Faililaiend";
+"About This App" = "Rakenduse teave: Märkmed";
+"Client Version" = "Kliendi versioon";
+"Server Version" = "Serveri versioon";
+"Privacy and Legal Policy" = "Privaatsus ja juriidilised tingimused";
+"Show Source Code on GitHub" = "Vaata lähtekoodi GitHubis";
+"Logout" = "Logi välja";
+"Are you sure you want to log out?" = "Kas sa oled kindel, et soovid välja logida?";
+"Enter a name for the folder where notes should be saved on the server" = "Sisesta kausta nimi, kus märkmed peaksid serveris salvestuma";
+"Settings" = "Seadistused";
+
+/* Onboarding title. The placeholder is the app name. */
+"Welcome to %@" = "Tere tulemast, see on %@";
+
+/* Onboarding feature title. */
+"Your Data, Your Control" = "Sinu andmed, sinu kontrolli all";
+
+/* Onboarding feature description. */
+"Keep your data secure and under your control." = "Hoia oma andmeid turvaliselt ja enda kontrolli all.";
+
+/* Onboarding feature title. */
+"Secure Collaboration" = "Turvaline ühistöö";
+
+/* Onboarding feature description. */
+"Work together and exchange files securely." = "Tööta üheskoos ja jaga faile turvaliselt.";
+
+/* Onboarding feature title. */
+"Always in Sync" = "Alati sünkroonis";
+
+/* Onboarding feature description. */
+"Your notes stay up to date across all your devices." = "Sinu märkmed on alati kõikides seadmetes ühed ja samad.";
+
+/* Onboarding feature title. */
+"Works Offline" = "Toimib võrguühenduseta";
+
+/* Onboarding feature description. */
+"Keep writing even without a connection." = "Saad jätkata kirjutamist ka võrguühenduse katkemisel.";
+
+/* Accessibility label of the button with more note actions */
+"More" = "Veel";
+
+/* Action to preview a note */
+"Preview" = "Eelvaade";
+
+/* Action to share a note */
+"Share" = "Jaga";
+
+/* Direct editing failure followed by the underlying error */
+"Cannot open file for direct editing: %@" = "Faili avamine otsemuutmiseks ei õnnestu: %@";
+
+/* Action offered when the collaborative editor fails to load */
+"Switch to Internal Editor" = "Kasuta sisseehitatud tekstitoimetit";

@@ -1,0 +1,322 @@
+/* Crash report email body placeholder */
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Παρακαλούμε δώστε όσο το δυνατόν περισσότερες λεπτομέρειες σχετικά με το τι κάνατε όταν συνέβη η συντριβή.>";
+
+/* Support email body placeholder */
+"<Please state your question or problem here>" = "Παρακαλούμε δηλώστε την ερώτησή σας ή το πρόβλημά σας εδώ";
+
+/* An error message */
+"A server installation could not be found. Check the server address." = "Δεν βρέθηκε εγκατάσταση διακομιστή. Ελέγξτε τη διεύθυνση του διακομιστή.";
+
+/* Acknowledgements */
+"Acknowledgements" = "Ευχαριστίες";
+
+/* Title of alert for adding a category */
+"Add Category" = "Προσθήκη κατηγορίας";
+
+/* Item to show all notes */
+"All" = "'Ολα";
+
+/* A menu action
+   A menu option for cancelling */
+"Cancel" = "Ακύρωση";
+
+/* Header title, categories */
+"CATEGORIES" = "ΚΑΤΗΓΟΡΙΕΣ";
+
+/* 'Category' menu item */
+"Category" = "Κατηγορία";
+
+/* Action to change category of a note */
+"Category…" = "Κατηγορία…";
+
+/* Action to change category of a note */
+"Change Category…" = "Αλλαγή κατηγορίας…";
+
+/* An error message */
+"Check username and password." = "Ελέγξτε το όνομα χρήστη και τον κωδικό πρόσβασης.";
+
+/* Crash report email subject */
+"NextcloudNotes Crash Report" = "Αναφορά Σφάλματος NextcloudNotes";
+
+/* No comment provided by engineer. */
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "Το NextcloudNotes κατέρρευσε την τελευταία φορά που εκκινήθηκε. Θέλετε να στείλετε μια αναφορά στον προγραμματιστή;";
+
+/* Support email subject */
+"NextcloudNotes Support Request" = "Αίτημα Υποστήριξης NextcloudNotes";
+
+/* A button title */
+"Connect" = "Σύνδεση";
+
+/* Status information, connected */
+"Connected to Notes on the server" = "Συνδεδεμένο με τις Σημειώσεις στον διακομιστή";
+
+/* An error message title */
+"Connection failure" = "Αποτυχία σύνδεσης";
+
+/* Alert view title */
+"Crash Detected" = "Ανιχνεύθηκε σφάλμα";
+
+/* Action to delete a note */
+"Delete" = "Διαγραφή";
+
+/* A menu action */
+"Delete Note" = "Διαγραφή σημείωσης";
+
+/* Prompt on alert for adding a category */
+"Enter a name for the new category" = "Εισάγετε ένα όνομα για τη νέα κατηγορία";
+
+/* The title of an error message */
+"Error Adding Note" = "Σφάλμα προσθήκης σημείωσης";
+
+/* The title of an error message */
+"Error Deleting Note" = "Σφάλμα διαγραφής σημείωσης";
+
+/* The title of an error message */
+"Error Getting Note" = "Σφάλμα λήψης σημείωσης";
+
+/* The title of an error message */
+"Error Syncing Notes" = "Σφάλμα συγχρονισμού σημειώσεων";
+
+/* The title of an error message */
+"Error Updating Note" = "Σφάλμα ενημέρωσης σημείωσης";
+
+/* The title of an error message */
+"Error Updating Notes" = "Σφάλμα ενημέρωσης σημειώσεων";
+
+/* An error message */
+"Failed to connect to a server. Check your settings." = "Αποτυχία σύνδεσης με διακομιστή. Ελέγξτε τις ρυθμίσεις σας.";
+
+/* Item to show favorite notes */
+"Favorites" = "Αγαπημένα";
+
+/* A menu option for plain sharing in html format */
+"HTML" = "HTML";
+
+/* A status label indicating that the user is logged in */
+"Logged In" = "Συνδεδεμένος";
+
+/* Header title, main */
+"MAIN" = "ΚΥΡΙΑ";
+
+/* A menu option for sharing in markdown format */
+"Markdown" = "Markdown";
+
+/* The title of a new note */
+"New note" = "Νέα σημείωση";
+
+/* No comment provided by engineer. */
+"No thanks" = "Όχι ευχαριστώ";
+
+/* Status information, not connected */
+"Not connected to Notes on a server" = "Μη συνδεδεμένο με Σημειώσεις σε διακομιστή";
+
+/* A status label indicating that the user is not logged in */
+"Not Logged In" = "Μη Συνδεδεμένος";
+
+/* Message about not being logged in */
+"Not logged in" = "Δεν είστε συνδεδεμένος";
+
+/* Title of the hint shown when pull-to-refresh cannot sync */
+"Not Synchronized" = "Not Synchronized";
+
+/* Title of alert to change title */
+"Note Title" = "Τίτλος σημείωσης";
+
+/* An error message */
+"Notes could not be found on your server. Make sure it is installed and enabled" = "Δεν βρέθηκαν σημειώσεις στον διακομιστή σας. Βεβαιωθείτε ότι είναι εγκατεστημένες και ενεργοποιημένες";
+
+/* An error message title */
+"Notes not found" = "Δεν βρέθηκαν σημειώσεις";
+
+/* Shown when pull-to-refresh is used in offline mode */
+"Offline Mode is on. Turn it off in Settings to sync." = "Offline Mode is on. Turn it off in Settings to sync.";
+
+/* Button, OK */
+"OK" = "OK";
+
+/* Title for Open In activity */
+"Open in…" = "Άνοιγμα σε...";
+
+/* A menu option for sharing in plain text format */
+"Plain Text" = "Απλό κείμενο";
+
+/* A message
+   A message to check network connection */
+"Please check network connection and login." = "Παρακαλώ ελέγξτε τη σύνδεση δικτύου και το login.";
+
+/* A button title */
+"Reconnect" = "Επανασύνδεση";
+
+/* Action to change title of a note
+   Caption of Rename button */
+"Rename" = "Μετονομασία";
+
+/* Message of alert to change title */
+"Rename the note" = "Μετονομάστε τη σημείωση";
+
+/* Action to change title of a note */
+"Rename…" = "Μετονομασία…";
+
+/* A menu option for sharing in rich text format */
+"Rich Text" = "Μορφοποιημένο κείμενο";
+
+/* Alert title for selecting server brand */
+"Server" = "Διακομιστής";
+
+/* An error message title */
+"Server not found" = "Δεν βρέθηκε διακομιστής";
+
+/* A message title */
+"Server Reachable" = "Ο διακομιστής είναι προσβάσιμος";
+
+/* Title of a menu with sharing options */
+"Share Note As" = "Κοινοποίηση σημείωσης ως";
+
+/* A message */
+"The network connection is working properly." = "Η σύνδεση δικτύου λειτουργεί σωστά.";
+
+/* An error message */
+"The note does not exist" = "Η σημείωση δεν υπάρχει";
+
+/* Shown when pull-to-refresh is used without a connection to the server */
+"The server is not reachable." = "The server is not reachable.";
+
+/* An error message */
+"This note is read-only and cannot be deleted." = "This note is read-only and cannot be deleted.";
+
+/* An error message */
+"This note is read-only. Your changes were not saved." = "This note is read-only. Your changes were not saved.";
+
+/* Alert message for selecting server brand */
+"Unable to automatically detect type of server.\nPlease select:" = "Δεν είναι δυνατή η αυτόματη ανίχνευση τύπου διακομιστή.\nΠαρακαλώ επιλέξτε:";
+
+/* A message title
+   The title of an error message */
+"Unable to Reach Server" = "Αδυναμία πρόσβασης στον διακομιστή";
+
+/* An error message title */
+"Unauthorized" = "Μη εξουσιοδοτημένος";
+
+/* Text displayed for notes not assigned to a category */
+"Uncategorized" = "Χωρίς κατηγορία";
+
+/* Message with Notes version, product name and version */
+"Using Notes %1$@ on %2$@ %3$@." = "Χρήση Notes %1$@ στο %2$@ %3$@.";
+
+/* No comment provided by engineer. */
+"Yes, please!" = "Ναι, παρακαλώ!";
+
+/* HUD subtitle when checking server capabilities */
+"Checking server capabilities" = "Έλεγχος δυνατοτήτων διακομιστή";
+
+/* HUD subtitle when checking server settings */
+"Checking server settings" = "Έλεγχος ρυθμίσεων διακομιστή";
+
+/* HUD subtitle when checking server status */
+"Checking server status" = "Έλεγχος κατάστασης διακομιστή";
+
+/* No comment provided by engineer. */
+"Connection error" = "Σφάλμα σύνδεσης";
+
+/* No comment provided by engineer. */
+"Do you want to connect to the server anyway?" = "Θέλετε να συνδεθείτε στον διακομιστή;";
+
+/* An error message title */
+"Error" = "Σφάλμα";
+
+/* No comment provided by engineer. */
+"No" = "Όχι";
+
+/* Title of alert to change notes folder */
+"Notes Folder" = "Φάκελος Σημειώσεων";
+
+/* A menu option for sharing in pdf format */
+"PDF" = "PDF";
+
+/* Caption of Save button */
+"Save" = "Αποθήκευση";
+
+/* No comment provided by engineer. */
+"The certificate for this server is invalid" = "Το πιστοποιητικό για αυτόν τον διακομιστή δεν είναι έγκυρο";
+
+/* No comment provided by engineer. */
+"View Certificate" = "Προβολή πιστοποιητικού";
+
+/* No comment provided by engineer. */
+"Yes" = "Ναι";
+
+// NEXTCLOUD
+"Select the account to add"   = "Επιλέξτε τον λογαριασμό που θέλετε να προσθέσετε";
+
+"Notes" = "Σημειώσεις";
+
+"Cancel" = "Ακύρωση";
+"Scan QR Code" = "Σάρωση QR Κωδικού";
+"Close" = "Κλείσιμο";
+"Server Address" = "Διεύθυνση Διακομιστή";
+"The address of your Nextcloud web interface when you open it in your browser." = "Η διεύθυνση της διεπαφής web του Nextcloud σας όταν την ανοίγετε στο πρόγραμμα περιήγησής σας.";
+"The entered server address is invalid." = "Η εισαχθείσα διεύθυνση διακομιστή είναι άκυρη.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "Βρέθηκαν λογαριασμοί από τις άλλες εφαρμογές μας σε αυτήν τη συσκευή. Θέλετε να προσθέσετε έναν από αυτούς;";
+"Shared Accounts" = "Κοινόχρηστοι Λογαριασμοί";
+
+// SettingsView
+"Account" = "Λογαριασμός";
+"Log Out" = "Αποσύνδεση";
+"Synchronization" = "Συγχρονισμός";
+"Synchronize on Start" = "Συγχρονισμός κατά την εκκίνηση";
+"Offline Mode" = "Λειτουργία εκτός σύνδεσης";
+"Server Settings" = "Ρυθμίσεις Διακομιστή";
+"Notes Path" = "Διαδρομή Σημειώσεων";
+"Internal Editor" = "Εσωτερικός Επεξεργαστής";
+"File Extension" = "Επέκταση Αρχείου";
+"About This App" = "Σχετικά με αυτήν την Εφαρμογή";
+"Client Version" = "Έκδοση Πελάτη";
+"Server Version" = "Έκδοση Διακομιστή";
+"Privacy and Legal Policy" = "Απόρρητο και όροι και προϋποθέσεις";
+"Show Source Code on GitHub" = "Εμφάνιση Πηγαίου Κώδικα στο GitHub";
+"Logout" = "Αποσύνδεση";
+"Are you sure you want to log out?" = "Είστε βέβαιοι ότι θέλετε να αποσυνδεθείτε;";
+"Enter a name for the folder where notes should be saved on the server" = "Εισάγετε ένα όνομα για το φάκελο όπου οι σημειώσεις θα αποθηκεύονται στον διακομιστή";
+"Settings" = "Ρυθμίσεις";
+
+/* Onboarding title. The placeholder is the app name. */
+"Welcome to %@" = "Welcome to %@";
+
+/* Onboarding feature title. */
+"Your Data, Your Control" = "Your Data, Your Control";
+
+/* Onboarding feature description. */
+"Keep your data secure and under your control." = "Keep your data secure and under your control.";
+
+/* Onboarding feature title. */
+"Secure Collaboration" = "Secure Collaboration";
+
+/* Onboarding feature description. */
+"Work together and exchange files securely." = "Work together and exchange files securely.";
+
+/* Onboarding feature title. */
+"Always in Sync" = "Always in Sync";
+
+/* Onboarding feature description. */
+"Your notes stay up to date across all your devices." = "Your notes stay up to date across all your devices.";
+
+/* Onboarding feature title. */
+"Works Offline" = "Works Offline";
+
+/* Onboarding feature description. */
+"Keep writing even without a connection." = "Keep writing even without a connection.";
+
+/* Accessibility label of the button with more note actions */
+"More" = "Περισσότερα";
+
+/* Action to preview a note */
+"Preview" = "Preview";
+
+/* Action to share a note */
+"Share" = "Κοινοποίηση";
+
+/* Direct editing failure followed by the underlying error */
+"Cannot open file for direct editing: %@" = "Cannot open file for direct editing: %@";
+
+/* Action offered when the collaborative editor fails to load */
+"Switch to Internal Editor" = "Switch to Internal Editor";

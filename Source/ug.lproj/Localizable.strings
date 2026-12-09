@@ -1,0 +1,322 @@
+/* Crash report email body placeholder */
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<ۋەقە يۈز بەرگەندە نېمە ئىش قىلغانلىقىڭىز ھەققىدە مۇمكىن قەدەر كۆپ تەپسىلاتلارنى بېرىڭ.>";
+
+/* Support email body placeholder */
+"<Please state your question or problem here>" = "سوئالىڭىزنى ياكى ۋەزىپىڭىزنى بۇ يەرگە كىرگۈزۈڭ:";
+
+/* An error message */
+"A server installation could not be found. Check the server address." = "بىر مۇلازىمېتىر قاچىلىنىشىنى تاپالمىدى. مۇلازىمېتىر ئادىرسىنى تەكشۈرۈڭ.";
+
+/* Acknowledgements */
+"Acknowledgements" = "ئېتىراپ قىلىندى";
+
+/* Title of alert for adding a category */
+"Add Category" = "تۈر قوش";
+
+/* Item to show all notes */
+"All" = "ھەممىسى";
+
+/* A menu action
+   A menu option for cancelling */
+"Cancel" = "ۋاز كەچ";
+
+/* Header title, categories */
+"CATEGORIES" = "تۈرلەر";
+
+/* 'Category' menu item */
+"Category" = "تۈر";
+
+/* Action to change category of a note */
+"Category…" = "تۈر...";
+
+/* Action to change category of a note */
+"Change Category…" = "تۈر ئۆزگەرت...";
+
+/* An error message */
+"Check username and password." = "ئىشلەتكۈچى ئىسمى ۋە پارولىنى تەكشۈر";
+
+/* Crash report email subject */
+"NextcloudNotes Crash Report" = "NextcloudNotes بۇزۇلۇش دوكىلاتى";
+
+/* No comment provided by engineer. */
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes ئالدىنقى قېتىم يۈرگۈزۈلگەندىن كىيىن غۇلىغان. بۇ ھەقتە ئۇچۇرنى ياسىغۇچىغا ئەۋەتمەكچىمۇسىز؟";
+
+/* Support email subject */
+"NextcloudNotes Support Request" = "NextcloudNotes ياردەمگە ئېرىشىش تەلىپى";
+
+/* A button title */
+"Connect" = "ئۇلا";
+
+/* Status information, connected */
+"Connected to Notes on the server" = "مۇلازىمېتىردىكى خاتىرە ئەپكە ئۇلاندى";
+
+/* An error message title */
+"Connection failure" = "ئۇلىنىش مەغلۇبىيتى";
+
+/* Alert view title */
+"Crash Detected" = "غۇلاش بايقالدى";
+
+/* Action to delete a note */
+"Delete" = "ئۆچۈر";
+
+/* A menu action */
+"Delete Note" = "ئۆچۈرۈش";
+
+/* Prompt on alert for adding a category */
+"Enter a name for the new category" = "يېڭى تۈرنىڭ نامىنى كىرگۈز";
+
+/* The title of an error message */
+"Error Adding Note" = "خاتىرە قوشۇش خاتالىقى";
+
+/* The title of an error message */
+"Error Deleting Note" = "خاتىرە ئۆچۈرۈش خاتالىقى";
+
+/* The title of an error message */
+"Error Getting Note" = "خاتىرىگە ئېرىشىش خاتالىقى";
+
+/* The title of an error message */
+"Error Syncing Notes" = "خاتىرىنى ماس-قەدەملەش خاتالىقى";
+
+/* The title of an error message */
+"Error Updating Note" = "خاتىرىنى يېڭىلاش خاتالىقى";
+
+/* The title of an error message */
+"Error Updating Notes" = "خاتىرىلەرنى يېڭىلاش خاتالىقى";
+
+/* An error message */
+"Failed to connect to a server. Check your settings." = "مۇلازىمېتىرغا ئۇلىنىش مەغلۇپ بولدى. تەڭشەكلەرنى تەكشۈرۈڭ.";
+
+/* Item to show favorite notes */
+"Favorites" = "ياقتۇردىغان";
+
+/* A menu option for plain sharing in html format */
+"HTML" = "HTML";
+
+/* A status label indicating that the user is logged in */
+"Logged In" = "تىزىمغا كىردى";
+
+/* Header title, main */
+"MAIN" = "ئاساسلىق";
+
+/* A menu option for sharing in markdown format */
+"Markdown" = "Markdown";
+
+/* The title of a new note */
+"New note" = "يېڭى خاتىرە";
+
+/* No comment provided by engineer. */
+"No thanks" = "ياق، رەھمەت";
+
+/* Status information, not connected */
+"Not connected to Notes on a server" = "مۇلازىمېتىردىكى خاتىرە ئەپكە ئۇلانمىدى";
+
+/* A status label indicating that the user is not logged in */
+"Not Logged In" = "تىزىمغا كىرمىدى";
+
+/* Message about not being logged in */
+"Not logged in" = "تىزىمغا كىرمىدى";
+
+/* Title of the hint shown when pull-to-refresh cannot sync */
+"Not Synchronized" = "Not Synchronized";
+
+/* Title of alert to change title */
+"Note Title" = "خاتىرە ماۋزوسى";
+
+/* An error message */
+"Notes could not be found on your server. Make sure it is installed and enabled" = "مۇلازىمېتىردا خاتىرە ئەپ تېپىلمىدى. ئۇنىڭ قاچىلانغان ھەمدە قوزغىتىلغانلىقىنى جەزىملەشتۈرۈڭ.";
+
+/* An error message title */
+"Notes not found" = "خاتىرە تېپىلمىدى";
+
+/* Shown when pull-to-refresh is used in offline mode */
+"Offline Mode is on. Turn it off in Settings to sync." = "Offline Mode is on. Turn it off in Settings to sync.";
+
+/* Button, OK */
+"OK" = "جەزملە";
+
+/* Title for Open In activity */
+"Open in…" = "بىلەن ئاچ...";
+
+/* A menu option for sharing in plain text format */
+"Plain Text" = "ئاددىي تېكىست";
+
+/* A message
+   A message to check network connection */
+"Please check network connection and login." = "تور ئۇلىنىشىنى تەكشۈرۈڭ ھەمدە تىزىمغا كىرىڭ.";
+
+/* A button title */
+"Reconnect" = "قايتا-ئۇلا";
+
+/* Action to change title of a note
+   Caption of Rename button */
+"Rename" = "ئىسىم ئۆزگەرت";
+
+/* Message of alert to change title */
+"Rename the note" = "خاتىرىنىڭ ئىسمىنى ئۆزگەرت";
+
+/* Action to change title of a note */
+"Rename…" = "ئىسىم ئۆزگەرت";
+
+/* A menu option for sharing in rich text format */
+"Rich Text" = "مول تېكىست";
+
+/* Alert title for selecting server brand */
+"Server" = "مۇلازىمېتىر";
+
+/* An error message title */
+"Server not found" = "مۇلازىمېتىر تېپىلمىدى";
+
+/* A message title */
+"Server Reachable" = "مۇلازىمېتىرغا ئۇلىغىلى بۇلىدۇ";
+
+/* Title of a menu with sharing options */
+"Share Note As" = "خاتىرىنى ھەمبەھىرلە";
+
+/* A message */
+"The network connection is working properly." = "تور ئۇلىنىشى توغرا ئىشلەۋاتىدۇ.";
+
+/* An error message */
+"The note does not exist" = "خاتىرە مەۋجۇت ئەمەس";
+
+/* Shown when pull-to-refresh is used without a connection to the server */
+"The server is not reachable." = "The server is not reachable.";
+
+/* An error message */
+"This note is read-only and cannot be deleted." = "This note is read-only and cannot be deleted.";
+
+/* An error message */
+"This note is read-only. Your changes were not saved." = "This note is read-only. Your changes were not saved.";
+
+/* Alert message for selecting server brand */
+"Unable to automatically detect type of server.\nPlease select:" = "مۇلازىمېتىر تىپىنى ئاپتۇماتىك بايقىغىلى بولمىدى.\nتاللاڭ:";
+
+/* A message title
+   The title of an error message */
+"Unable to Reach Server" = "مۇلازىمېتىرغا يەتكىلى بولمىدى";
+
+/* An error message title */
+"Unauthorized" = "ئىجازەتسىز";
+
+/* Text displayed for notes not assigned to a category */
+"Uncategorized" = "تۈرگە ئايرىلمىغان";
+
+/* Message with Notes version, product name and version */
+"Using Notes %1$@ on %2$@ %3$@." = "Using Notes %1$@ on %2$@ %3$@.";
+
+/* No comment provided by engineer. */
+"Yes, please!" = "شۇنداق، رەھمەت!";
+
+/* HUD subtitle when checking server capabilities */
+"Checking server capabilities" = "مۇلازىمېتىر ئىقتىدارىنى تەكشۈرۋاتىدۇ";
+
+/* HUD subtitle when checking server settings */
+"Checking server settings" = "مۇلازىمېتىر تەڭشەكلىرىنى تەكشۈرۋاتىدۇ";
+
+/* HUD subtitle when checking server status */
+"Checking server status" = "مۇلازىمېتىر ھالىتىنى تەكشۈرۋاتىدۇ";
+
+/* No comment provided by engineer. */
+"Connection error" = "ئۇلىنىش خاتالىقى";
+
+/* No comment provided by engineer. */
+"Do you want to connect to the server anyway?" = "سىز يەنىلا بۇ مۇلازىمېتىرغا ئۇلىماقچىمۇ؟";
+
+/* An error message title */
+"Error" = "خاتالىق";
+
+/* No comment provided by engineer. */
+"No" = "ياق";
+
+/* Title of alert to change notes folder */
+"Notes Folder" = "خاتىرە قىسقۇچى";
+
+/* A menu option for sharing in pdf format */
+"PDF" = "PDF";
+
+/* Caption of Save button */
+"Save" = "ساقلا";
+
+/* No comment provided by engineer. */
+"The certificate for this server is invalid" = "بۇ مۇلازىمېتىرنىڭ گۇۋاھنامىسى ئىناۋەتسىز";
+
+/* No comment provided by engineer. */
+"View Certificate" = "كىنىشكىنى كۆر";
+
+/* No comment provided by engineer. */
+"Yes" = "ماقۇل";
+
+// NEXTCLOUD
+"Select the account to add"   = "قوشۇش ئۈچۈن ھېساباتنى تاللاڭ";
+
+"Notes" = "ئىزاھاتلار";
+
+"Cancel" = "ۋاز كەچ";
+"Scan QR Code" = "QR كودىنى سىكانىرلا";
+"Close" = "ياپ";
+"Server Address" = "مۇلازىمېتىر ئادرېسى";
+"The address of your Nextcloud web interface when you open it in your browser." = "سىز تور كۆرگۈچتە ئاچقاندىكى Nextcloud توربەتنىڭ ئادىرسى.";
+"The entered server address is invalid." = "كىرگۈزگەن مۇلازىمېتىر ئادرېسى ئىناۋەتسىز";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "بۇ ئۈسكۈنىدە باشقا ئەپلىرىمىزدىكى ھېساباتلار تېپىلدى. بۇلارنىڭ بىرىنى قوشماقچىمۇسىز؟";
+"Shared Accounts" = "ئورتاقلاشقان ھېسابات";
+
+// SettingsView
+"Account" = "ھېسابات";
+"Log Out" = "تىزىمدىن چىق";
+"Synchronization" = "ماس قەدەملەش";
+"Synchronize on Start" = "باشلانغاندا ماسقەدەملە";
+"Offline Mode" = "تورسىز ھالەت";
+"Server Settings" = "مۇلازىمېتىر تەڭشىكى";
+"Notes Path" = "خاتىرە يولى";
+"Internal Editor" = "ئىچكىي تەھرىرلىگۈچ";
+"File Extension" = "ھۆججەت كېڭەيتىلمىسى";
+"About This App" = "بۇ ئەپ توغىرسىدا";
+"Client Version" = "خېرىدار نەشىرى";
+"Server Version" = "مۇلازىمېتىر نەشىرى";
+"Privacy and Legal Policy" = "مەخپىيەتلىك ۋە قانۇن سىياسىتى";
+"Show Source Code on GitHub" = "مەنبە كودىنى GitHub دا كۆرسەت";
+"Logout" = "تىزىمدىن چىق";
+"Are you sure you want to log out?" = "سىز راستىنلا چىكىنمەكچىمۇ؟";
+"Enter a name for the folder where notes should be saved on the server" = "خاتىرىلەرنىڭ مۇلازىمېتىردا ساقلىندىغان بىر قىسقۇچ نامىنى كىرگۈز";
+"Settings" = "تەڭشەكلەر";
+
+/* Onboarding title. The placeholder is the app name. */
+"Welcome to %@" = "Welcome to %@";
+
+/* Onboarding feature title. */
+"Your Data, Your Control" = "Your Data, Your Control";
+
+/* Onboarding feature description. */
+"Keep your data secure and under your control." = "Keep your data secure and under your control.";
+
+/* Onboarding feature title. */
+"Secure Collaboration" = "Secure Collaboration";
+
+/* Onboarding feature description. */
+"Work together and exchange files securely." = "Work together and exchange files securely.";
+
+/* Onboarding feature title. */
+"Always in Sync" = "Always in Sync";
+
+/* Onboarding feature description. */
+"Your notes stay up to date across all your devices." = "Your notes stay up to date across all your devices.";
+
+/* Onboarding feature title. */
+"Works Offline" = "Works Offline";
+
+/* Onboarding feature description. */
+"Keep writing even without a connection." = "Keep writing even without a connection.";
+
+/* Accessibility label of the button with more note actions */
+"More" = "تېخىمۇ كۆپ";
+
+/* Action to preview a note */
+"Preview" = "ئالدىن كۆرۈش";
+
+/* Action to share a note */
+"Share" = "ھەمبەھىرلە";
+
+/* Direct editing failure followed by the underlying error */
+"Cannot open file for direct editing: %@" = "Cannot open file for direct editing: %@";
+
+/* Action offered when the collaborative editor fails to load */
+"Switch to Internal Editor" = "Switch to Internal Editor";

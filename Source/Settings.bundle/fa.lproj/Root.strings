@@ -1,0 +1,20 @@
+/* 
+  Root.strings
+  iOCNotes
+
+  Created by Peter Hedlund on 6/22/14.
+  Copyright (c) 2014 Peter Hedlund. All rights reserved.
+*/
+"About" = "درباره";
+
+"Acknowledgements" = "تقدیر و تشکرها";
+
+"Advanced Settings" = "تنظیمات پیشرفته";
+
+"Caution: Turning the switch on will remove all notes locally. Unsynced changes will be lost. Use only if you are experiencing problems." = "احتیاط: فعال کردن این گزینه تمامی یادداشت‌های ذخیره‌شده روی دستگاه را حذف خواهد کرد. تغییراتی که همگام‌سازی نشده باشند از دست می‌روند. فقط در صورتی استفاده کنید که با برنامه مشکل دارید.";
+
+"Reset local notes database" = "بازنشانی پایگاه‌داده محلی یادداشت‌ها";
+
+"Third-party licenses" = "پروانه‌های شخص ثالث";
+
+"Version" = "نسخه";

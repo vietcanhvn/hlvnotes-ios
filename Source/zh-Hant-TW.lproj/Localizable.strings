@@ -1,0 +1,322 @@
+/* Crash report email body placeholder */
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<請盡可能提供您在發生當機時正在執行的操作詳細資訊。>";
+
+/* Support email body placeholder */
+"<Please state your question or problem here>" = "請在此說明您的問題或狀況";
+
+/* An error message */
+"A server installation could not be found. Check the server address." = "找不到伺服器安裝。請檢查伺服器位址。";
+
+/* Acknowledgements */
+"Acknowledgements" = "致謝";
+
+/* Title of alert for adding a category */
+"Add Category" = "新增類別";
+
+/* Item to show all notes */
+"All" = "全部";
+
+/* A menu action
+   A menu option for cancelling */
+"Cancel" = "Cancel";
+
+/* Header title, categories */
+"CATEGORIES" = "類別";
+
+/* 'Category' menu item */
+"Category" = "類別";
+
+/* Action to change category of a note */
+"Category…" = "類別…";
+
+/* Action to change category of a note */
+"Change Category…" = "變更類別…";
+
+/* An error message */
+"Check username and password." = "請檢查使用者名稱和密碼。";
+
+/* Crash report email subject */
+"NextcloudNotes Crash Report" = "NextcloudNotes 當機報告";
+
+/* No comment provided by engineer. */
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes 上次啟動時發生當機。您要傳送報告給開發者嗎？";
+
+/* Support email subject */
+"NextcloudNotes Support Request" = "NextcloudNotes 支援請求";
+
+/* A button title */
+"Connect" = "連線";
+
+/* Status information, connected */
+"Connected to Notes on the server" = "已連線至伺服器上的「筆記」";
+
+/* An error message title */
+"Connection failure" = "連線失敗";
+
+/* Alert view title */
+"Crash Detected" = "偵測到當機";
+
+/* Action to delete a note */
+"Delete" = "Delete";
+
+/* A menu action */
+"Delete Note" = "刪除筆記";
+
+/* Prompt on alert for adding a category */
+"Enter a name for the new category" = "輸入新類別的名稱";
+
+/* The title of an error message */
+"Error Adding Note" = "新增筆記時發生錯誤";
+
+/* The title of an error message */
+"Error Deleting Note" = "刪除筆記時發生錯誤";
+
+/* The title of an error message */
+"Error Getting Note" = "取得筆記時發生錯誤";
+
+/* The title of an error message */
+"Error Syncing Notes" = "同步筆記時發生錯誤";
+
+/* The title of an error message */
+"Error Updating Note" = "更新筆記時發生錯誤";
+
+/* The title of an error message */
+"Error Updating Notes" = "更新筆記時發生錯誤";
+
+/* An error message */
+"Failed to connect to a server. Check your settings." = "無法連線至伺服器。請檢查您的設定。";
+
+/* Item to show favorite notes */
+"Favorites" = "喜愛";
+
+/* A menu option for plain sharing in html format */
+"HTML" = "HTML";
+
+/* A status label indicating that the user is logged in */
+"Logged In" = "已登入";
+
+/* Header title, main */
+"MAIN" = "主要";
+
+/* A menu option for sharing in markdown format */
+"Markdown" = "Markdown";
+
+/* The title of a new note */
+"New note" = "新筆記";
+
+/* No comment provided by engineer. */
+"No thanks" = "不用了，謝謝";
+
+/* Status information, not connected */
+"Not connected to Notes on a server" = "未連線至伺服器上的「筆記」";
+
+/* A status label indicating that the user is not logged in */
+"Not Logged In" = "未登入";
+
+/* Message about not being logged in */
+"Not logged in" = "未登入";
+
+/* Title of the hint shown when pull-to-refresh cannot sync */
+"Not Synchronized" = "Not Synchronized";
+
+/* Title of alert to change title */
+"Note Title" = "筆記標題";
+
+/* An error message */
+"Notes could not be found on your server. Make sure it is installed and enabled" = "在您的伺服器上找不到「筆記」。請確認其已安裝並啟用";
+
+/* An error message title */
+"Notes not found" = "找不到筆記";
+
+/* Shown when pull-to-refresh is used in offline mode */
+"Offline Mode is on. Turn it off in Settings to sync." = "Offline Mode is on. Turn it off in Settings to sync.";
+
+/* Button, OK */
+"OK" = "確定";
+
+/* Title for Open In activity */
+"Open in…" = "開啟在...";
+
+/* A menu option for sharing in plain text format */
+"Plain Text" = "純文字";
+
+/* A message
+   A message to check network connection */
+"Please check network connection and login." = "請檢查網路連線並登入。";
+
+/* A button title */
+"Reconnect" = "重新連線";
+
+/* Action to change title of a note
+   Caption of Rename button */
+"Rename" = "Rename";
+
+/* Message of alert to change title */
+"Rename the note" = "重新命名筆記";
+
+/* Action to change title of a note */
+"Rename…" = "重新命名…";
+
+/* A menu option for sharing in rich text format */
+"Rich Text" = "格式化文字";
+
+/* Alert title for selecting server brand */
+"Server" = "伺服器";
+
+/* An error message title */
+"Server not found" = "找不到 Nextcloud 伺服器";
+
+/* A message title */
+"Server Reachable" = "伺服器可連線";
+
+/* Title of a menu with sharing options */
+"Share Note As" = "將筆記分享為";
+
+/* A message */
+"The network connection is working properly." = "網路連線運作正常。";
+
+/* An error message */
+"The note does not exist" = "筆記不存在";
+
+/* Shown when pull-to-refresh is used without a connection to the server */
+"The server is not reachable." = "The server is not reachable.";
+
+/* An error message */
+"This note is read-only and cannot be deleted." = "This note is read-only and cannot be deleted.";
+
+/* An error message */
+"This note is read-only. Your changes were not saved." = "This note is read-only. Your changes were not saved.";
+
+/* Alert message for selecting server brand */
+"Unable to automatically detect type of server.\nPlease select:" = "無法自動偵測伺服器類型。\n請選擇：";
+
+/* A message title
+   The title of an error message */
+"Unable to Reach Server" = "無法連線至伺服器";
+
+/* An error message title */
+"Unauthorized" = "未授權";
+
+/* Text displayed for notes not assigned to a category */
+"Uncategorized" = "未分類";
+
+/* Message with Notes version, product name and version */
+"Using Notes %1$@ on %2$@ %3$@." = "正在 %2$@ %3$@ 上使用筆記 %1$@。";
+
+/* No comment provided by engineer. */
+"Yes, please!" = "好的！";
+
+/* HUD subtitle when checking server capabilities */
+"Checking server capabilities" = "正在檢查伺服器功能";
+
+/* HUD subtitle when checking server settings */
+"Checking server settings" = "正在檢查伺服器設定";
+
+/* HUD subtitle when checking server status */
+"Checking server status" = "正在檢查伺服器狀態";
+
+/* No comment provided by engineer. */
+"Connection error" = "連線錯誤";
+
+/* No comment provided by engineer. */
+"Do you want to connect to the server anyway?" = "您依然想連線到伺服器嗎？";
+
+/* An error message title */
+"Error" = "錯誤";
+
+/* No comment provided by engineer. */
+"No" = "No";
+
+/* Title of alert to change notes folder */
+"Notes Folder" = "筆記資料夾";
+
+/* A menu option for sharing in pdf format */
+"PDF" = "PDF";
+
+/* Caption of Save button */
+"Save" = "Save";
+
+/* No comment provided by engineer. */
+"The certificate for this server is invalid" = "此伺服器的憑證無效";
+
+/* No comment provided by engineer. */
+"View Certificate" = "檢視憑證";
+
+/* No comment provided by engineer. */
+"Yes" = "Yes";
+
+// NEXTCLOUD
+"Select the account to add"   = "選取要新增的帳號";
+
+"Notes" = "筆記";
+
+"Cancel" = "Cancel";
+"Scan QR Code" = "掃描 QR 碼";
+"Close" = "關閉";
+"Server Address" = "伺服器位址";
+"The address of your Nextcloud web interface when you open it in your browser." = "您在瀏覽器中開啟 Nextcloud 網頁介面時的位址。";
+"The entered server address is invalid." = "輸入的伺服器位址無效。";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "在此裝置上找到來自我們其他應用程式的帳號。您要加入其中一個嗎？";
+"Shared Accounts" = "共用帳號";
+
+// SettingsView
+"Account" = "帳號";
+"Log Out" = "登出";
+"Synchronization" = "同步";
+"Synchronize on Start" = "啟動時同步";
+"Offline Mode" = "離線模式";
+"Server Settings" = "伺服器設定";
+"Notes Path" = "筆記路徑";
+"Internal Editor" = "內部編輯器";
+"File Extension" = "副檔名";
+"About This App" = "關於此應用程式";
+"Client Version" = "用戶端版本";
+"Server Version" = "伺服器版本";
+"Privacy and Legal Policy" = "隱私權與法律政策";
+"Show Source Code on GitHub" = "在 GitHub 上顯示原始碼";
+"Logout" = "登出";
+"Are you sure you want to log out?" = "確定要登出嗎？";
+"Enter a name for the folder where notes should be saved on the server" = "輸入應在伺服器上儲存筆記的資料夾名稱";
+"Settings" = "Settings";
+
+/* Onboarding title. The placeholder is the app name. */
+"Welcome to %@" = "Welcome to %@";
+
+/* Onboarding feature title. */
+"Your Data, Your Control" = "Your Data, Your Control";
+
+/* Onboarding feature description. */
+"Keep your data secure and under your control." = "Keep your data secure and under your control.";
+
+/* Onboarding feature title. */
+"Secure Collaboration" = "Secure Collaboration";
+
+/* Onboarding feature description. */
+"Work together and exchange files securely." = "Work together and exchange files securely.";
+
+/* Onboarding feature title. */
+"Always in Sync" = "Always in Sync";
+
+/* Onboarding feature description. */
+"Your notes stay up to date across all your devices." = "Your notes stay up to date across all your devices.";
+
+/* Onboarding feature title. */
+"Works Offline" = "Works Offline";
+
+/* Onboarding feature description. */
+"Keep writing even without a connection." = "Keep writing even without a connection.";
+
+/* Accessibility label of the button with more note actions */
+"More" = "More";
+
+/* Action to preview a note */
+"Preview" = "Preview";
+
+/* Action to share a note */
+"Share" = "Share";
+
+/* Direct editing failure followed by the underlying error */
+"Cannot open file for direct editing: %@" = "Cannot open file for direct editing: %@";
+
+/* Action offered when the collaborative editor fails to load */
+"Switch to Internal Editor" = "Switch to Internal Editor";

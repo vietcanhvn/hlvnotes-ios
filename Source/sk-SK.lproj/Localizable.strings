@@ -1,0 +1,322 @@
+/* Crash report email body placeholder */
+"<Please provide as much details as possible about what you were doing when the crash occurred.>" = "<Uveďte čo najviac podrobností o tom, čo ste robili, keď došlo k zlyhaniu.>";
+
+/* Support email body placeholder */
+"<Please state your question or problem here>" = "Tu uveďte svoju otázku alebo problém";
+
+/* An error message */
+"A server installation could not be found. Check the server address." = "Inštaláciu servera sa nepodarilo nájsť. Skontrolujte adresu servera.";
+
+/* Acknowledgements */
+"Acknowledgements" = "Poďakovanie";
+
+/* Title of alert for adding a category */
+"Add Category" = "Pridať kategóriu";
+
+/* Item to show all notes */
+"All" = "Všetko";
+
+/* A menu action
+   A menu option for cancelling */
+"Cancel" = "Zrušiť";
+
+/* Header title, categories */
+"CATEGORIES" = "KATEGÓRIE";
+
+/* 'Category' menu item */
+"Category" = "Kategória";
+
+/* Action to change category of a note */
+"Category…" = "Kategória…";
+
+/* Action to change category of a note */
+"Change Category…" = "Zmeniť kategóriu…";
+
+/* An error message */
+"Check username and password." = "Skontrolujte používateľské meno a heslo.";
+
+/* Crash report email subject */
+"NextcloudNotes Crash Report" = "NextcloudNotes Oznámenie o zlyhaní";
+
+/* No comment provided by engineer. */
+"NextcloudNotes crashed last time it was launched. Do you want to send a report to the developer?" = "NextcloudNotes zlyhal pri poslednom spustení. Chcete poslať správu vývojárovi?";
+
+/* Support email subject */
+"NextcloudNotes Support Request" = "Žiadosť o podporu NextcloudNotes";
+
+/* A button title */
+"Connect" = "Pripojiť";
+
+/* Status information, connected */
+"Connected to Notes on the server" = "Pripojené k Notes/Poznámky na serveri";
+
+/* An error message title */
+"Connection failure" = "Chyba pripojenia";
+
+/* Alert view title */
+"Crash Detected" = "Bol zistený pád aplikácie";
+
+/* Action to delete a note */
+"Delete" = "Zmazať";
+
+/* A menu action */
+"Delete Note" = "Zmazať poznámku";
+
+/* Prompt on alert for adding a category */
+"Enter a name for the new category" = "Zadajte názov novej kategórie";
+
+/* The title of an error message */
+"Error Adding Note" = "Pri pridávaní poznámky sa vyskytla chyba";
+
+/* The title of an error message */
+"Error Deleting Note" = "Pri mazaní poznámky sa vyskytla chyba";
+
+/* The title of an error message */
+"Error Getting Note" = "Pri získavaní poznámky sa vyskytla chyba";
+
+/* The title of an error message */
+"Error Syncing Notes" = "Pri synchronizácii poznámok sa vyskytla chyba";
+
+/* The title of an error message */
+"Error Updating Note" = "Pri úprave poznámky sa vyskytla chyba";
+
+/* The title of an error message */
+"Error Updating Notes" = "Pri aktualizácii poznámok sa vyskytla chyba";
+
+/* An error message */
+"Failed to connect to a server. Check your settings." = "Nepodarilo sa pripojiť k serveru. Skontrolujte svoje nastavenia.";
+
+/* Item to show favorite notes */
+"Favorites" = "Obľúbené";
+
+/* A menu option for plain sharing in html format */
+"HTML" = "HTML";
+
+/* A status label indicating that the user is logged in */
+"Logged In" = "Prihlásený";
+
+/* Header title, main */
+"MAIN" = "HLAVNÉ";
+
+/* A menu option for sharing in markdown format */
+"Markdown" = "Markdown";
+
+/* The title of a new note */
+"New note" = "Nová poznámka";
+
+/* No comment provided by engineer. */
+"No thanks" = "Nie, ďakujem";
+
+/* Status information, not connected */
+"Not connected to Notes on a server" = "Nie je pripojené k aplikácii Notes na serveri";
+
+/* A status label indicating that the user is not logged in */
+"Not Logged In" = "Neprihlásený";
+
+/* Message about not being logged in */
+"Not logged in" = "Neprihlásený";
+
+/* Title of the hint shown when pull-to-refresh cannot sync */
+"Not Synchronized" = "Nesynchronizované";
+
+/* Title of alert to change title */
+"Note Title" = "Nadpis poznámky";
+
+/* An error message */
+"Notes could not be found on your server. Make sure it is installed and enabled" = "Aplikáciu Notes sa na vašom serveri nepodarilo nájsť. Skontrolujte, či je nainštalovaná a zapnutá";
+
+/* An error message title */
+"Notes not found" = "Poznámky sa nenašli";
+
+/* Shown when pull-to-refresh is used in offline mode */
+"Offline Mode is on. Turn it off in Settings to sync." = "Režim offline je zapnutý. Ak chcete synchronizovať, vypnite ho v Nastaveniach.";
+
+/* Button, OK */
+"OK" = "OK";
+
+/* Title for Open In activity */
+"Open in…" = "Otvoriť v...";
+
+/* A menu option for sharing in plain text format */
+"Plain Text" = "Obyčajný text";
+
+/* A message
+   A message to check network connection */
+"Please check network connection and login." = "Skontrolujte sieťové pripojenie a prihlasovacie údaje.";
+
+/* A button title */
+"Reconnect" = "Pripojiť znova";
+
+/* Action to change title of a note
+   Caption of Rename button */
+"Rename" = "Premenovať";
+
+/* Message of alert to change title */
+"Rename the note" = "Premenovať poznámku";
+
+/* Action to change title of a note */
+"Rename…" = "Premenovať…";
+
+/* A menu option for sharing in rich text format */
+"Rich Text" = "Formátovaný text";
+
+/* Alert title for selecting server brand */
+"Server" = "Server";
+
+/* An error message title */
+"Server not found" = "Server nebol nájdený";
+
+/* A message title */
+"Server Reachable" = "Server je dostupný";
+
+/* Title of a menu with sharing options */
+"Share Note As" = "Zdieľať poznámku ako";
+
+/* A message */
+"The network connection is working properly." = "Sieťové pripojenie funguje normálne.";
+
+/* An error message */
+"The note does not exist" = "Poznámka neexistuje";
+
+/* Shown when pull-to-refresh is used without a connection to the server */
+"The server is not reachable." = "Server nie je dostupný.";
+
+/* An error message */
+"This note is read-only and cannot be deleted." = "Táto poznámka je len na čítanie a nedá sa odstrániť.";
+
+/* An error message */
+"This note is read-only. Your changes were not saved." = "Táto poznámka je len na čítanie. Vaše zmeny sa neuložili.";
+
+/* Alert message for selecting server brand */
+"Unable to automatically detect type of server.\nPlease select:" = "Nepodarilo sa automaticky zistiť typ servera.\nProsím, vyberte:";
+
+/* A message title
+   The title of an error message */
+"Unable to Reach Server" = "Nepodarilo sa pripojiť k serveru";
+
+/* An error message title */
+"Unauthorized" = "Nemáte oprávnenie";
+
+/* Text displayed for notes not assigned to a category */
+"Uncategorized" = "Nezaradené";
+
+/* Message with Notes version, product name and version */
+"Using Notes %1$@ on %2$@ %3$@." = "Používanie aplikácie Notes %1$@ na %2$@ %3$@.";
+
+/* No comment provided by engineer. */
+"Yes, please!" = "Áno, prosím!";
+
+/* HUD subtitle when checking server capabilities */
+"Checking server capabilities" = "Kontrola schopností servera";
+
+/* HUD subtitle when checking server settings */
+"Checking server settings" = "Kontrola nastavení servera";
+
+/* HUD subtitle when checking server status */
+"Checking server status" = "Kontrola stavu servera";
+
+/* No comment provided by engineer. */
+"Connection error" = "Chyba pripojenia";
+
+/* No comment provided by engineer. */
+"Do you want to connect to the server anyway?" = "Chcete sa napriek tomu pripojiť k serveru?";
+
+/* An error message title */
+"Error" = "Chyba";
+
+/* No comment provided by engineer. */
+"No" = "Nie";
+
+/* Title of alert to change notes folder */
+"Notes Folder" = "Priečinok pre poznámky";
+
+/* A menu option for sharing in pdf format */
+"PDF" = "PDF";
+
+/* Caption of Save button */
+"Save" = "Uložiť";
+
+/* No comment provided by engineer. */
+"The certificate for this server is invalid" = "Certifikát tohto servera je neplatný";
+
+/* No comment provided by engineer. */
+"View Certificate" = "Zobraziť certifikát";
+
+/* No comment provided by engineer. */
+"Yes" = "Áno";
+
+// NEXTCLOUD
+"Select the account to add"   = "Vyberte účet, ktorý chcete pridať";
+
+"Notes" = "Notes";
+
+"Cancel" = "Zrušiť";
+"Scan QR Code" = "Skenovať QR kód";
+"Close" = "Zatvoriť";
+"Server Address" = "Adresa servera";
+"The address of your Nextcloud web interface when you open it in your browser." = "Adresa webového rozhrania Nextcloudu, ktoré otvárate v prehliadači.";
+"The entered server address is invalid." = "Zadaná adresa servera je neplatná.";
+"Accounts from our other apps were found on this device. Would you like to add one of these?" = "V tomto zariadení boli nájdené účty z našich ďalších aplikácií. Chcete niektorý z nich pridať?";
+"Shared Accounts" = "Zdieľané účty";
+
+// SettingsView
+"Account" = "Účet";
+"Log Out" = "Odhlásiť sa";
+"Synchronization" = "Synchronizácia";
+"Synchronize on Start" = "Synchronizovať pri štarte";
+"Offline Mode" = "Režim offline";
+"Server Settings" = "Nastavenia servera";
+"Notes Path" = "Cesta k poznámkam";
+"Internal Editor" = "Interný editor";
+"File Extension" = "Prípona súboru";
+"About This App" = "O tejto aplikácii";
+"Client Version" = "Verzia klienta";
+"Server Version" = "Verzia servera";
+"Privacy and Legal Policy" = "Ochrana osobných údajov a právne zásady";
+"Show Source Code on GitHub" = "Zobraziť zdrojový kód na GitHube";
+"Logout" = "Odhlásiť sa";
+"Are you sure you want to log out?" = "Naozaj sa chcete odhlásiť?";
+"Enter a name for the folder where notes should be saved on the server" = "Zadajte názov priečinka, do ktorého sa majú na serveri ukladať poznámky";
+"Settings" = "Nastavenia";
+
+/* Onboarding title. The placeholder is the app name. */
+"Welcome to %@" = "Vitajte v aplikácii %@";
+
+/* Onboarding feature title. */
+"Your Data, Your Control" = "Vaše údaje pod vašou kontrolou";
+
+/* Onboarding feature description. */
+"Keep your data secure and under your control." = "Uchovajte svoje údaje v bezpečí a pod svojou kontrolou.";
+
+/* Onboarding feature title. */
+"Secure Collaboration" = "Bezpečná spolupráca";
+
+/* Onboarding feature description. */
+"Work together and exchange files securely." = "Spolupracujte a bezpečne si vymieňajte súbory.";
+
+/* Onboarding feature title. */
+"Always in Sync" = "Vždy synchronizované";
+
+/* Onboarding feature description. */
+"Your notes stay up to date across all your devices." = "Vaše poznámky zostanú aktuálne na všetkých vašich zariadeniach.";
+
+/* Onboarding feature title. */
+"Works Offline" = "Funguje aj offline";
+
+/* Onboarding feature description. */
+"Keep writing even without a connection." = "Pokračujte v písaní aj bez pripojenia.";
+
+/* Accessibility label of the button with more note actions */
+"More" = "Viac";
+
+/* Action to preview a note */
+"Preview" = "Náhľad";
+
+/* Action to share a note */
+"Share" = "Zdieľať";
+
+/* Direct editing failure followed by the underlying error */
+"Cannot open file for direct editing: %@" = "Súbor sa nedá otvoriť na priame úpravy: %@";
+
+/* Action offered when the collaborative editor fails to load */
+"Switch to Internal Editor" = "Prepnúť na interný editor";

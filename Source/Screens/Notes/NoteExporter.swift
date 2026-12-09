@@ -1,0 +1,224 @@
+// SPDX-FileCopyrightText: 2016-2021 Peter Hedlund
+// SPDX-License-Identifier: BSD-2-Clause
+
+import CoreFoundation
+import UIKit
+
+class NoteExporter: NSObject {
+
+    var text: String
+    var title: String
+    var viewController: UIViewController
+    var barButtonItem: UIBarButtonItem?
+    var sourceRect: CGRect?
+    var sourceView: UIView?
+    
+    var alert: UIAlertController!
+
+    init(title: String, text: String, viewController: UIViewController, from barButtonItem: UIBarButtonItem) {
+        self.viewController = viewController
+        self.barButtonItem = barButtonItem
+        self.text = text
+        self.title = title
+        super.init()
+    }
+
+    init(title: String, text: String, viewController: UIViewController, from rect: CGRect, in view: UIView) {
+        self.viewController = viewController
+        self.sourceRect = rect
+        self.sourceView = view
+        self.text = text
+        self.title = title
+        super.init()
+    }
+
+    func showMenu() -> Void {
+        alert = UIAlertController(title: NSLocalizedString("Share Note As", comment: "Title of a menu with sharing options"), message: nil, preferredStyle: .actionSheet)
+        let plainTextAction = UIAlertAction(title: NSLocalizedString("Plain Text", comment: "A menu option for sharing in plain text format"), style: .default, handler: beginExport(type: "txt"))
+        let markdownAction = UIAlertAction(title: NSLocalizedString("Markdown", comment: "A menu option for sharing in markdown format"), style: .default, handler: beginExport(type: "md"))
+        let htmlAction = UIAlertAction(title: NSLocalizedString("HTML", comment: "A menu option for plain sharing in html format"), style: .default, handler: beginExport(type: "html"))
+        let richTextAction = UIAlertAction(title: NSLocalizedString("Rich Text", comment: "A menu option for sharing in rich text format"), style: .default, handler: beginExport(type: "rtf"))
+        let pdfAction = UIAlertAction(title: NSLocalizedString("PDF", comment: "A menu option for sharing in pdf format"), style: .default, handler: beginExport(type: "pdf"))
+        let cancelAction = UIAlertAction(title: NSLocalizedString("Cancel", comment: "A menu option for cancelling"), style: .cancel, handler: beginExport(type: ""))
+        
+        alert.addAction(plainTextAction)
+        alert.addAction(markdownAction)
+        alert.addAction(htmlAction)
+        alert.addAction(richTextAction)
+        alert.addAction(pdfAction)
+        alert.addAction(cancelAction)
+        alert.modalPresentationStyle = .popover
+        
+        if let popover = alert.popoverPresentationController {
+            popover.delegate = self
+            popover.barButtonItem = self.barButtonItem
+            if let sourceRect = sourceRect {
+                popover.sourceRect = sourceRect
+                popover.sourceView = sourceView
+            }
+            popover.permittedArrowDirections = .any
+        }
+        viewController.present(alert, animated: true, completion: nil)
+    }
+    
+    private func beginExport(type: String) -> (_ action: UIAlertAction) -> Void {
+        return { [weak self] alertAction in
+            guard let self = self else {
+                return
+            }
+            guard !self.text.isEmpty else {
+                return
+            }
+            let fileManager = FileManager.default
+            let docDir = fileManager.urls(for: .documentDirectory, in: .userDomainMask).first
+            if let outputDirectory = docDir?.appendingPathComponent("export") {
+                var isDir : ObjCBool = true
+                if fileManager.fileExists(atPath: outputDirectory.path, isDirectory: &isDir) {
+                    do {
+                        try fileManager.removeItem(at: outputDirectory)
+                    } catch { }
+                }
+                do {
+                    try fileManager.createDirectory(at: outputDirectory, withIntermediateDirectories: true, attributes: nil)
+                } catch { }
+                let fileURL = outputDirectory.appendingPathComponent(self.title, isDirectory: false).appendingPathExtension(type)
+                var activityItems: [Any]?
+                var formatter: UIPrintFormatter
+
+                switch type {
+                case "txt":
+                    do {
+                        try self.text.write(to: fileURL, atomically: true, encoding: .utf8)
+                        formatter = UISimpleTextPrintFormatter(text: self.text)
+                        formatter.perPageContentInsets = UIEdgeInsets(top: 72, left: 72, bottom: 72, right: 72)
+                        activityItems = [formatter, fileURL]
+                    } catch {}
+                case "md":
+                    do {
+                        try self.text.write(to: fileURL, atomically: true, encoding: .utf8)
+                        if let viewFormatter = (self.viewController as? EditorViewController)?.noteView.viewPrintFormatter() {
+                            formatter = viewFormatter
+                            formatter.perPageContentInsets = UIEdgeInsets(top: 72, left: 72, bottom: 72, right: 72)
+                            activityItems = [formatter, self.text, fileURL]
+                        } else {
+                            activityItems = [self.text, fileURL]
+                        }
+                    } catch {}
+                case "html":
+                    do {
+                        let htmlTemplate = self.asHtml()
+                        try htmlTemplate.write(to: fileURL, atomically: true, encoding: .utf8)
+                        formatter = UIMarkupTextPrintFormatter(markupText: self.asHtml())
+                        formatter.perPageContentInsets = UIEdgeInsets(top: 72, left: 72, bottom: 72, right: 72)
+                        activityItems = [formatter, htmlTemplate, fileURL]
+                    } catch { }
+
+                case "rtf":
+                    do {
+                        if let data = self.asHtml().data(using: String.Encoding.utf8) {
+                            let options: [NSAttributedString.DocumentReadingOptionKey: Any] = [
+                                .documentType: NSAttributedString.DocumentType.html,
+                                .characterEncoding: NSNumber(value: String.Encoding.utf8.rawValue)
+                            ]
+                            let attributedString = try NSAttributedString(data: data, options: options, documentAttributes: nil)
+
+                            let rtfOptions: [NSAttributedString.DocumentAttributeKey: Any] = [
+                                .documentType: NSAttributedString.DocumentType.rtf,
+                                .characterEncoding: NSNumber(value: String.Encoding.utf8.rawValue)
+                            ]
+                            let rtfData = try attributedString.data(from: NSMakeRange(0, attributedString.length), documentAttributes: rtfOptions)
+                            try rtfData.write(to: fileURL, options: .atomicWrite)
+                            formatter = UISimpleTextPrintFormatter(attributedText: attributedString)
+                            formatter.perPageContentInsets = UIEdgeInsets(top: 72, left: 72, bottom: 72, right: 72)
+                            activityItems = [formatter, rtfData, fileURL]
+                        }
+                    } catch { }
+                case "pdf":
+                    let formatter = UIMarkupTextPrintFormatter(markupText: self.asHtml())
+                    let renderer = UIPrintPageRenderer()
+                    renderer.addPrintFormatter(formatter, startingAtPageAt: 0)
+
+                    let bestPaper = UIPrintPaper.bestPaper(forPageSize: .zero, withPapersFrom: [])
+                    let page = CGRect(origin: .zero, size: bestPaper.paperSize)
+                    let printable = page.insetBy(dx: 72, dy: 72)
+
+                    renderer.setValue(NSValue(cgRect: page), forKey: "paperRect")
+                    renderer.setValue(NSValue(cgRect: printable), forKey: "printableRect")
+
+                    let pdfData = NSMutableData()
+                    UIGraphicsBeginPDFContextToData(pdfData, .zero, nil)
+
+                    for i in 1...renderer.numberOfPages {
+                        UIGraphicsBeginPDFPage();
+                        let bounds = UIGraphicsGetPDFContextBounds()
+                        renderer.drawPage(at: i - 1, in: bounds)
+                    }
+
+                    UIGraphicsEndPDFContext();
+
+                    pdfData.write(to: fileURL, atomically: true)
+                    activityItems = [pdfData]
+
+                default:
+                    self.viewController.dismiss(animated: true, completion: nil)
+                }
+                if let activityItems = activityItems {
+                    var openInAppActivity: PBHOpenInActivity?
+                    if let barButton = self.barButtonItem {
+                        openInAppActivity = PBHOpenInActivity(from: barButton)
+                    }
+                    if let sourceRect = self.sourceRect,
+                        let sourceView = self.sourceView {
+                        openInAppActivity = PBHOpenInActivity(from: sourceRect, in: sourceView)
+                    }
+                    if let openInAppActivity = openInAppActivity{
+                        let activityViewController = UIActivityViewController(activityItems: activityItems, applicationActivities: [openInAppActivity])
+                        if let popover = activityViewController.popoverPresentationController {
+                            popover.delegate = self
+                            popover.barButtonItem = self.barButtonItem
+                            popover.sourceView = self.sourceView
+                            popover.sourceRect = self.sourceRect ?? .zero
+                            popover.permittedArrowDirections = .any
+                        }
+                        self.viewController.present(activityViewController, animated: true, completion: nil)
+                    }
+                }
+            }
+        }
+    }
+
+    private func asHtml() -> String {
+        var result = ""
+        let outputHtml = MarkdownRenderer.html(from: text)
+        let title = self.title.strippingHTML()
+        let htmlTemplate = """
+            <?xml version="1.0" encoding="utf-8"?>
+            <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+            <html xmlns="http://www.w3.org/1999/xhtml">
+                <head>
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=2.0, user-scalable=yes" />
+                    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:;">
+                    <title>
+                        \(title)
+                    </title>
+                </head>
+                <body>
+                    <article>
+                        \(outputHtml)
+                    </article>
+                </body>
+            </html>
+            """
+        result = htmlTemplate
+        return result
+    }
+
+}
+
+extension NoteExporter: UIPopoverPresentationControllerDelegate {
+
+    func adaptivePresentationStyle(for controller: UIPresentationController) -> UIModalPresentationStyle {
+        return .none
+    }
+
+}
