@@ -40,7 +40,13 @@ final class HLVLoginModel {
                 let (endpoint, login, token) = try await NextcloudKit.shared.getLoginFlowV2(serverUrl: server, options: options)
                 startPolling(token: token, endpoint: endpoint)
                 loginAddress = login
+#if targetEnvironment(simulator)
+                // Store screenshots: the login page is opened in a desktop browser instead.
+                let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+                try? login.absoluteString.write(to: docs.appendingPathComponent("hlv_login_url.txt"), atomically: true, encoding: .utf8)
+#else
                 isPresentingLoginPage = true
+#endif
             } catch {
                 endLogin(error)
             }
@@ -150,6 +156,9 @@ struct HLVLoginView: View {
         .padding(.horizontal, 32)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemBackground))
+#if targetEnvironment(simulator)
+        .task { model.logIn() }
+#endif
         .task(id: model.isPresentingLoginPage) {
             guard model.isPresentingLoginPage, let url = model.loginAddress else { return }
             await model.presentLoginPage(url, using: webAuthenticationSession)

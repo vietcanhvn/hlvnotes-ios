@@ -18,7 +18,11 @@ struct ContentView: View {
     ///
     /// Show once at launch, after which ``KeychainHelper/shouldShowOnboarding`` is set to false.
     ///
+#if targetEnvironment(simulator)
+    @State private var isPresentingOnboarding = false
+#else
     @State private var isPresentingOnboarding = KeychainHelper.shouldShowOnboarding
+#endif
 
     private var onboardingTitle: String {
         let appName = Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? NCBrandOptions.shared.brandName
@@ -119,6 +123,32 @@ struct ContentView: View {
                 .tag(1)
             }
             .tint(Color(NCBrandColor.shared.brandColor))
+#if targetEnvironment(simulator)
+            .task { await runSimulatorScreenHook() }
+#endif
         }
     }
 }
+
+#if targetEnvironment(simulator)
+extension ContentView {
+    /// Store screenshots only: HLV_SCREEN=tab:N | note:TITLE opens that screen once after launch.
+    @MainActor
+    func runSimulatorScreenHook() async {
+        guard let spec = ProcessInfo.processInfo.environment["HLV_SCREEN"], !spec.isEmpty else { return }
+        try? await Task.sleep(nanoseconds: 4_000_000_000)
+        let parts = spec.split(separator: ":", maxSplits: 1).map(String.init)
+        let arg = parts.count > 1 ? parts[1] : ""
+        switch parts[0] {
+        case "tab":
+            selection = Int(arg) ?? 0
+        case "note":
+            if let note = Note.all()?.first(where: { $0.title == arg }) {
+                _ = NotesPresenter.openEditor(for: note, isNewNote: false)
+            }
+        default:
+            break
+        }
+    }
+}
+#endif
