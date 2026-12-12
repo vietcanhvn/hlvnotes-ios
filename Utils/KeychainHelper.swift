@@ -254,7 +254,8 @@ struct KeychainHelper {
 
     static var internalEditor: Bool {
         get {
-            return UserDefaults.standard.bool(forKey: "InternalEditor")
+            // HaiLua: default to the fast built-in editor (server direct editing loads a heavy web editor)
+            return UserDefaults.standard.object(forKey: "InternalEditor") as? Bool ?? true
         }
         set {
             UserDefaults.standard.set(newValue, forKey: "InternalEditor")
