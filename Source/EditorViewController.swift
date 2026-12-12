@@ -100,6 +100,7 @@ class EditorViewController: UIViewController {
             bottomConstraint,
         ])
 
+        hlvInstallFormatBar()
         navigationItem.leftBarButtonItem = dismissButton
         navigationItem.rightBarButtonItem = moreButton
 
@@ -686,5 +687,126 @@ extension EditorViewController: UITextViewDelegate {
 extension CharacterSet {
     func containsUnicodeScalars(of character: Character) -> Bool {
         return character.unicodeScalars.allSatisfy(contains(_:))
+    }
+}
+
+// MARK: - HaiLua: formatting bar above the keyboard (Markdown shortcuts for the built-in editor)
+
+extension EditorViewController {
+
+    func hlvInstallFormatBar() {
+        let bar = UIToolbar(frame: CGRect(x: 0, y: 0, width: 320, height: 44))
+        bar.tintColor = .ph_iconColor
+        func item(_ symbol: String, _ label: String, _ action: Selector) -> UIBarButtonItem {
+            let b = UIBarButtonItem(image: UIImage(systemName: symbol), style: .plain, target: self, action: action)
+            b.accessibilityLabel = label
+            return b
+        }
+        let flex = { UIBarButtonItem(barButtonSystemItem: .flexibleSpace, target: nil, action: nil) }
+        bar.items = [
+            item("textformat.size", "Tiêu đề", #selector(hlvHeading)), flex(),
+            item("bold", "Đậm", #selector(hlvBold)), flex(),
+            item("italic", "Nghiêng", #selector(hlvItalic)), flex(),
+            item("strikethrough", "Gạch ngang", #selector(hlvStrike)), flex(),
+            item("list.bullet", "Danh sách", #selector(hlvBullet)), flex(),
+            item("list.number", "Danh sách số", #selector(hlvNumbered)), flex(),
+            item("checklist", "Ô đánh dấu", #selector(hlvCheckbox)), flex(),
+            item("link", "Liên kết", #selector(hlvLink)), flex(),
+            item("keyboard.chevron.compact.down", "Ẩn bàn phím", #selector(hlvHideKeyboard)),
+        ]
+        bar.sizeToFit()
+        noteView.inputAccessoryView = bar
+    }
+
+    @objc private func hlvHeading() { hlvCycleHeading() }
+    @objc private func hlvBold() { hlvWrap("**") }
+    @objc private func hlvItalic() { hlvWrap("*") }
+    @objc private func hlvStrike() { hlvWrap("~~") }
+    @objc private func hlvBullet() { hlvToggleLinePrefix("- ") }
+    @objc private func hlvNumbered() { hlvToggleLinePrefix("1. ") }
+    @objc private func hlvCheckbox() { hlvToggleLinePrefix("- [ ] ") }
+    @objc private func hlvHideKeyboard() { noteView.endEditing(true) }
+
+    @objc private func hlvLink() {
+        let ns = noteView.text as NSString
+        let sel = noteView.selectedRange
+        let text = sel.length > 0 ? ns.substring(with: sel) : ""
+        let inserted = "[\(text)](https://)"
+        hlvReplace(sel, with: inserted)
+        // put the cursor inside the URL (after "https://") or inside the brackets when no text
+        let cursor = text.isEmpty ? sel.location + 1 : sel.location + inserted.utf16.count - 1
+        noteView.selectedRange = NSRange(location: cursor, length: 0)
+    }
+
+    private func hlvReplace(_ range: NSRange, with string: String) {
+        guard noteView.isEditable,
+              let start = noteView.position(from: noteView.beginningOfDocument, offset: range.location),
+              let end = noteView.position(from: start, offset: range.length),
+              let textRange = noteView.textRange(from: start, to: end) else { return }
+        noteView.replace(textRange, withText: string) // registers undo and notifies the delegate
+    }
+
+    private func hlvWrap(_ marker: String) {
+        let ns = noteView.text as NSString
+        let sel = noteView.selectedRange
+        let m = marker.count
+        // already wrapped -> unwrap
+        if sel.location >= m, sel.location + sel.length + m <= ns.length,
+           ns.substring(with: NSRange(location: sel.location - m, length: m)) == marker,
+           ns.substring(with: NSRange(location: sel.location + sel.length, length: m)) == marker {
+            let inner = ns.substring(with: sel)
+            hlvReplace(NSRange(location: sel.location - m, length: sel.length + 2 * m), with: inner)
+            noteView.selectedRange = NSRange(location: sel.location - m, length: sel.length)
+            return
+        }
+        let inner = ns.substring(with: sel)
+        hlvReplace(sel, with: marker + inner + marker)
+        noteView.selectedRange = NSRange(location: sel.location + m, length: sel.length)
+    }
+
+    private func hlvLineRange() -> NSRange {
+        (noteView.text as NSString).lineRange(for: noteView.selectedRange)
+    }
+
+    private static let hlvListPrefixes = ["- [ ] ", "- [x] ", "- ", "* ", "1. "]
+
+    private func hlvToggleLinePrefix(_ prefix: String) {
+        let ns = noteView.text as NSString
+        let range = hlvLineRange()
+        let block = ns.substring(with: range)
+        var lines = block.components(separatedBy: "\n")
+        let trailingNewline = lines.last == ""
+        if trailingNewline { lines.removeLast() }
+        if lines.isEmpty { lines = [""] }
+        let allHave = lines.allSatisfy { $0.hasPrefix(prefix) }
+        var n = 1
+        let out = lines.map { line -> String in
+            var body = line
+            for p in Self.hlvListPrefixes where body.hasPrefix(p) { body.removeFirst(p.count); break }
+            if let r = body.range(of: "^[0-9]+\\. ", options: .regularExpression) { body.removeSubrange(r) }
+            if allHave { return body }
+            defer { n += 1 }
+            return (prefix == "1. " ? "\(n). " : prefix) + body
+        }
+        let joined = out.joined(separator: "\n") + (trailingNewline ? "\n" : "")
+        hlvReplace(range, with: joined)
+        let endOfFirstLine = range.location + (out.first?.utf16.count ?? 0)
+        noteView.selectedRange = lines.count == 1 ? NSRange(location: endOfFirstLine, length: 0)
+                                                  : NSRange(location: range.location, length: joined.utf16.count - (trailingNewline ? 1 : 0))
+    }
+
+    private func hlvCycleHeading() {
+        let ns = noteView.text as NSString
+        let range = hlvLineRange()
+        var line = ns.substring(with: range)
+        let trailingNewline = line.hasSuffix("\n")
+        if trailingNewline { line.removeLast() }
+        var level = 0
+        while line.hasPrefix("#") { line.removeFirst(); level += 1 }
+        if line.hasPrefix(" ") { line.removeFirst() }
+        let next = level >= 3 ? 0 : level + 1 // none -> H1 -> H2 -> H3 -> none
+        let newLine = (next == 0 ? "" : String(repeating: "#", count: next) + " ") + line
+        hlvReplace(range, with: newLine + (trailingNewline ? "\n" : ""))
+        noteView.selectedRange = NSRange(location: range.location + newLine.utf16.count, length: 0)
     }
 }
