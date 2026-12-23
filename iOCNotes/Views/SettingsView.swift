@@ -90,7 +90,7 @@ struct SettingsView: View {
                     FormDetailView("Client Version", detail: .constant("\(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "nil") (\(Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "nil"))"))
                     FormDetailView("Server Version", detail: .constant(KeychainHelper.productVersion))
 
-                    if let url = URL(string: NCBrandOptions.shared.privacyUrl) {
+                    if let url = NCBrandOptions.shared.privacyURL(server: KeychainHelper.server) {
                         NavigationLink("Privacy and Legal Policy") {
                             WebView(initialURL: url)
                         }

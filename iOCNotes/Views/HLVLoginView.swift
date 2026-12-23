@@ -1,8 +1,9 @@
 // SPDX-FileCopyrightText: 2026 HaiLua
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
-// HaiLua Notes: login locked to the HaiLua server (NCBrandOptions.loginBaseUrl).
-// Same Login Flow v2 as NextcloudKitUI's ServerAddressView, without the server address field.
+// HaiLua Notes: branded login screen. The user types any Nextcloud server address
+// (NCBrandOptions.loginBaseUrl is only an editable suggestion), then logs in with Login Flow v2,
+// the same flow as NextcloudKitUI's ServerAddressView.
 
 import AuthenticationServices
 import NextcloudKit
@@ -21,16 +22,37 @@ final class HLVLoginModel {
     var isPresentingAlert = false
     var isPresentingLoginPage = false
     var loginAddress: URL?
+    var serverAddress: String = NCBrandOptions.shared.loginBaseUrl
 
     init(userAgent: String?, addAccount: @escaping AddAccountHandler) {
         self.userAgent = userAgent
         self.addAccount = addAccount
     }
 
+    /// Accepts "example.com", "https://example.com/", "https://example.com/index.php" or a sub-path install.
+    static func normalizedServer(_ input: String) -> String? {
+        var text = input.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty else { return nil }
+        if !text.lowercased().hasPrefix("http://") && !text.lowercased().hasPrefix("https://") {
+            text = "https://" + text
+        }
+        guard let components = canonicalServerComponents(from: text),
+              let host = components.host, !host.isEmpty,
+              let url = components.url else {
+            return nil
+        }
+        return url.absoluteString
+    }
+
     func logIn() {
         guard isActive == false else { return }
+        guard let server = Self.normalizedServer(serverAddress) else {
+            errorMessage = String(localized: "Invalid server address")
+            isPresentingAlert = true
+            return
+        }
         isActive = true
-        let server = NCBrandOptions.shared.loginBaseUrl
+        serverAddress = server
 
         Task {
             do {
@@ -114,10 +136,6 @@ struct HLVLoginView: View {
         _model = State(initialValue: HLVLoginModel(userAgent: userAgent, addAccount: addAccount))
     }
 
-    private var serverHost: String {
-        URL(string: NCBrandOptions.shared.loginBaseUrl)?.host() ?? NCBrandOptions.shared.loginBaseUrl
-    }
-
     var body: some View {
         @Bindable var model = model
 
@@ -131,6 +149,21 @@ struct HLVLoginView: View {
                 .font(.largeTitle.bold())
                 .foregroundStyle(Color.accent)
             Spacer()
+            VStack(alignment: .leading, spacing: 6) {
+                Text("Server address")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                TextField("https://", text: $model.serverAddress)
+                    .textFieldStyle(.roundedBorder)
+                    .keyboardType(.URL)
+                    .textContentType(.URL)
+                    .textInputAutocapitalization(.never)
+                    .autocorrectionDisabled()
+                    .submitLabel(.go)
+                    .onSubmit { model.logIn() }
+                    .disabled(model.isActive)
+            }
+            .frame(maxWidth: 360)
             Button {
                 model.logIn()
             } label: {
@@ -148,9 +181,6 @@ struct HLVLoginView: View {
             .tint(Color.accent)
             .controlSize(.large)
             .disabled(model.isActive)
-            Text(serverHost)
-                .font(.footnote)
-                .foregroundStyle(.secondary)
             Spacer().frame(height: 40)
         }
         .padding(.horizontal, 32)

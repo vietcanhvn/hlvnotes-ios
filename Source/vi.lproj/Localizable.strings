@@ -323,3 +323,7 @@
 
 "Log in" = "Đăng nhập";
 "Login Failed" = "Đăng nhập thất bại";
+
+/* HaiLua login screen */
+"Server address" = "Địa chỉ máy chủ";
+"Invalid server address" = "Địa chỉ máy chủ không hợp lệ";

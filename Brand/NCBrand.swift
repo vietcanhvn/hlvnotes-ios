@@ -22,16 +22,30 @@ class NCBrandOptions: NSObject {
     var brandName: String = "HaiLua Notes"
     var textCopyrightNextcloudiOS: String = "Nextcloud Hydrogen for iOS %@ © 2024"
     var textCopyrightNextcloudServer: String = "Nextcloud Server %@"
+    // HaiLua: not locked to a server. Only an editable suggestion pre-filled on the login screen.
     var loginBaseUrl: String = "https://nex.xemthem.link"
 
-    var privacyUrl: String = "https://nex.xemthem.link/hlvnotes/privacy"
+    // HaiLua: a path is resolved against the signed-in account's server, see privacyURL(server:)
+    var privacyUrl: String = "/hlvnotes/privacy"
     var sourceCodeUrl: String = "https://github.com/vietcanhvn/hlvnotes-ios"
 
     var capabilitiesGroup: String = "group.vip.hailua.notes"
     var capabilitiesGroupApps: String = "group.vip.hailua.notes"
 
-    var disableCustomLoginUrl: Bool = true
+    var disableCustomLoginUrl: Bool = false
     var disableMultiAccount: Bool = true
+
+    /// HaiLua: privacy page for the account on `server`; a full URL in `privacyUrl` is used as-is.
+    func privacyURL(server: String) -> URL? {
+        guard privacyUrl.hasPrefix("/") else {
+            return URL(string: privacyUrl)
+        }
+        guard let components = canonicalServerComponents(from: server), components.host != nil,
+              let base = components.url?.absoluteString else {
+            return nil
+        }
+        return URL(string: base + privacyUrl)
+    }
 }
 
 class NCBrandColor: NSObject {
